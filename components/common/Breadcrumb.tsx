@@ -24,6 +24,7 @@ export default function BreadcrumbBanner({
   homeHref = "/",
   className = "",
 }: BreadcrumbBannerProps) {
+  const bannerImage = "/img5.webp";
   const trail = details
     ? [
         { label: homeLabel, href: homeHref },
@@ -43,19 +44,17 @@ export default function BreadcrumbBanner({
       className={`relative isolate overflow-hidden bg-[#061830] ${className}`}
     >
       {/* Mobile background image - below 640px only */}
-      {image && (
-        <div className="absolute inset-0 sm:hidden">
-          <Image
-            src={image}
-            alt={imageAlt ?? title}
-            fill
-            priority
-            sizes="100vw"
-            className="object-cover object-center"
-          />
-          <div className="absolute inset-0 bg-gradient-to-r from-[#061830]/80 via-[#061830]/55 to-[#061830]/30" />
-        </div>
-      )}
+      <div className="absolute inset-0 sm:hidden">
+        <Image
+          src={bannerImage}
+          alt={imageAlt ?? title}
+          fill
+          priority
+          sizes="100vw"
+          className="object-cover object-center"
+        />
+        <div className="absolute inset-0 bg-gradient-to-r from-[#061830]/80 via-[#061830]/55 to-[#061830]/30" />
+      </div>
 
       <div className="relative grid min-h-[240px] sm:min-h-[320px] sm:grid-cols-[50%_50%]">
         {/* Left: Breadcrumb trail + Title */}
@@ -120,16 +119,14 @@ export default function BreadcrumbBanner({
           className="relative hidden min-h-[260px] overflow-hidden sm:block lg:min-h-[320px]"
         >
           <div className="absolute inset-0 overflow-hidden sm:[clip-path:polygon(18%_0,100%_0,100%_100%,0_100%)]">
-            {image && (
-              <Image
-                src={image}
-                alt={imageAlt ?? title}
-                fill
-                priority
-                sizes="(min-width:1024px) 50vw, 50vw"
-                className="object-cover object-center"
-              />
-            )}
+            <Image
+              src={bannerImage}
+              alt={imageAlt ?? title}
+              fill
+              priority
+              sizes="(min-width:1024px) 50vw, 50vw"
+              className="object-cover object-center"
+            />
           </div>
         </ScrollReveal>
       </div>

@@ -40,8 +40,7 @@ function BlogDetailContent({
         current={site.blog.breadcrumb.current}
         title={blog.title}
         details={blog.title}
-        image={blog.image}
-        imageAlt={blog.imageAlt}
+        image="/img5.webp"
         homeLabel={site.blog.breadcrumb.homeLabel}
         homeHref={site.blog.breadcrumb.homeHref}
       />

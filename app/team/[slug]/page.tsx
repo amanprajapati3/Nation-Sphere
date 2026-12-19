@@ -116,8 +116,7 @@ function TeamDetailContent({
         current={site.team.breadcrumb.current}
         title={site.team.detailLabels?.breadcrumbTitle || "Meet your advisor"}
         details={profile.breadcrumbLabel}
-        image={member.image}
-        imageAlt={member.name}
+        image="/img5.webp"
         homeLabel={site.team.breadcrumb.homeLabel}
         homeHref={site.team.breadcrumb.homeHref}
       />

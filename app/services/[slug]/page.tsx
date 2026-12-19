@@ -130,8 +130,7 @@ function ServiceDetailContent({
         current={site.services.breadcrumb.current}
         title={service.title}
         details={service.title}
-        image={service.image}
-        imageAlt={service.imageAlt}
+        image="/img5.webp"
         homeLabel={site.services.breadcrumb.homeLabel}
         homeHref={site.services.breadcrumb.homeHref}
       />

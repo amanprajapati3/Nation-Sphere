@@ -1133,7 +1133,7 @@
               "homeLabel": "Home",
               "homeHref": "/",
               "current": "Services",
-              "image": "/img3.webp",
+              "image": "/img5.webp",
               "imageAlt": "Immigration consultant guiding an applicant"
             },
             "detailLabels": {
@@ -1310,7 +1310,7 @@
               "homeLabel": "Home",
               "homeHref": "/",
               "current": "Testimonials",
-              "image": "/img6.webp",
+              "image": "/img5.webp",
               "imageAlt": "Happy Nationsphere clients"
             }
           }
@@ -2007,7 +2007,7 @@
                 "slug": "david-thompson",
                 "name": "David Thompson",
                 "role": "Academic Mobility Advisor",
-                "image": "/people/person-8.webp",
+                "image": "/people/person-2.webp",
                 "bio": "Guides students through admissions-aligned visa files, financial evidence, and post-study options.",
                 "experience": "6+ Years",
                 "email": "info@example.com",
@@ -2040,7 +2040,7 @@
                 "slug": "olivia-davis",
                 "name": "Olivia Davis",
                 "role": "Business Immigration Specialist",
-                "image": "/people/person-7.webp",
+                "image": "/people/person-4.webp",
                 "bio": "Advises professionals and founders on investor visas, business plans, and cross-border compliance.",
                 "experience": "10+ Years",
                 "email": "info@example.com",
