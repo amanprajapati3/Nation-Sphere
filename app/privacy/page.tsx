@@ -1,0 +1,22 @@
+import { site } from "@/data";
+import BreadcrumbBanner from "@/components/common/Breadcrumb";
+import LegalPage from "@/components/sections/legal/LegalPage";
+
+export default function PrivacyPage() {
+  const page = site.legal.privacy;
+  const { breadcrumb } = page;
+
+  return (
+    <>
+      <BreadcrumbBanner
+        current={breadcrumb.current}
+        title={breadcrumb.title}
+        image={breadcrumb.image}
+        imageAlt={breadcrumb.imageAlt}
+        homeLabel={breadcrumb.homeLabel}
+        homeHref={breadcrumb.homeHref}
+      />
+      <LegalPage data={page} />
+    </>
+  );
+}

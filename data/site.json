@@ -1,0 +1,3568 @@
+{
+  "NationsphereEmbassies": {
+    "templateComponents": {
+      "template-1": {
+        "shared": {
+          "Header": "NationsphereEmbassiesHeader1",
+          "Footer": "NationsphereEmbassiesFooter1"
+        },
+        "pages": {
+          "home": {
+            "components": [
+              {
+                "key": "Banner",
+                "component": "NationsphereEmbassiesBanner1"
+              },
+              {
+                "key": "About",
+                "component": "NationsphereEmbassiesAbout1"
+              },
+              {
+                "key": "Services",
+                "component": "NationsphereEmbassiesServices1"
+              },
+              {
+                "key": "StatusTracker",
+                "component": "NationsphereEmbassiesStatusTracker1"
+              },
+              {
+                "key": "Destinations",
+                "component": "NationsphereEmbassiesDestinations1"
+              },
+              {
+                "key": "Testimonial",
+                "component": "NationsphereEmbassiesTestimonial1"
+              },
+              {
+                "key": "Blog",
+                "component": "NationsphereEmbassiesBlog1"
+              },
+              {
+                "key": "CtaBanner",
+                "component": "NationsphereEmbassiesCtaBanner1"
+              }
+            ]
+          },
+          "about": {
+            "components": [
+              {
+                "key": "BreadcrumbBanner",
+                "component": "BreadcrumbBanner"
+              },
+              {
+                "key": "About",
+                "component": "NationsphereEmbassiesAbout1"
+              },
+              {
+                "key": "WhyChooseUs",
+                "component": "NationsphereEmbassiesWhyChooseUs1"
+              },
+              {
+                "key": "MissionVision",
+                "component": "NationsphereEmbassiesMissionVision1"
+              }
+            ]
+          },
+          "services": {
+            "components": [
+              {
+                "key": "BreadcrumbBanner",
+                "component": "BreadcrumbBanner"
+              },
+              {
+                "key": "Services",
+                "component": "NationsphereEmbassiesServices1"
+              },
+              {
+                "key": "CtaBanner",
+                "component": "NationsphereEmbassiesCtaBanner1"
+              }
+            ]
+          },
+          "contact": {
+            "components": [
+              {
+                "key": "BreadcrumbBanner",
+                "component": "BreadcrumbBanner"
+              },
+              {
+                "key": "Contact",
+                "component": "NationsphereEmbassiesContact1"
+              }
+            ]
+          },
+          "team": {
+            "components": [
+              {
+                "key": "BreadcrumbBanner",
+                "component": "BreadcrumbBanner"
+              },
+              {
+                "key": "Team",
+                "component": "NationsphereEmbassiesTeam1"
+              },
+              {
+                "key": "CtaBanner",
+                "component": "NationsphereEmbassiesCtaBanner1"
+              }
+            ]
+          },
+          "testimonial": {
+            "components": [
+              {
+                "key": "BreadcrumbBanner",
+                "component": "BreadcrumbBanner"
+              },
+              {
+                "key": "Testimonial",
+                "component": "NationsphereEmbassiesTestimonial1"
+              },
+              {
+                "key": "CtaBanner",
+                "component": "NationsphereEmbassiesCtaBanner1"
+              }
+            ]
+          },
+          "blog": {
+            "components": [
+              {
+                "key": "BreadcrumbBanner",
+                "component": "BreadcrumbBanner"
+              },
+              {
+                "key": "Blog",
+                "component": "NationsphereEmbassiesBlog1"
+              },
+              {
+                "key": "CtaBanner",
+                "component": "NationsphereEmbassiesCtaBanner1"
+              }
+            ]
+          },
+          "faq": {
+            "components": [
+              {
+                "key": "BreadcrumbBanner",
+                "component": "BreadcrumbBanner"
+              },
+              {
+                "key": "Faq",
+                "component": "NationsphereEmbassiesFaq1"
+              },
+              {
+                "key": "CtaBanner",
+                "component": "NationsphereEmbassiesCtaBanner1"
+              }
+            ]
+          },
+          "enquiry": {
+            "components": [
+              {
+                "key": "BreadcrumbBanner",
+                "component": "BreadcrumbBanner"
+              },
+              {
+                "key": "Enquiry",
+                "component": "NationsphereEmbassiesEnquiry1"
+              },
+              {
+                "key": "CtaBanner",
+                "component": "NationsphereEmbassiesCtaBanner1"
+              }
+            ]
+          },
+          "assessment": {
+            "components": [
+              {
+                "key": "BreadcrumbBanner",
+                "component": "BreadcrumbBanner"
+              },
+              {
+                "key": "Assessment",
+                "component": "NationsphereEmbassiesAssessment1"
+              }
+            ]
+          },
+          "choose": {
+            "components": [
+              {
+                "key": "BreadcrumbBanner",
+                "component": "BreadcrumbBanner"
+              },
+              {
+                "key": "WhyChooseUs",
+                "component": "NationsphereEmbassiesWhyChooseUs1"
+              },
+              {
+                "key": "Team",
+                "component": "NationsphereEmbassiesTeam1"
+              },
+              {
+                "key": "CtaBanner",
+                "component": "NationsphereEmbassiesCtaBanner1"
+              }
+            ]
+          },
+          "mission": {
+            "components": [
+              {
+                "key": "BreadcrumbBanner",
+                "component": "BreadcrumbBanner"
+              },
+              {
+                "key": "MissionVision",
+                "component": "NationsphereEmbassiesMissionVision1"
+              },
+              {
+                "key": "Team",
+                "component": "NationsphereEmbassiesTeam1"
+              },
+              {
+                "key": "CtaBanner",
+                "component": "NationsphereEmbassiesCtaBanner1"
+              }
+            ]
+          },
+          "process": {
+            "components": [
+              {
+                "key": "BreadcrumbBanner",
+                "component": "BreadcrumbBanner"
+              },
+              {
+                "key": "Process",
+                "component": "NationsphereEmbassiesProcess1"
+              },
+              {
+                "key": "CtaBanner",
+                "component": "NationsphereEmbassiesCtaBanner1"
+              }
+            ]
+          },
+          "thank-you": {
+            "components": [
+              {
+                "key": "ThankYou",
+                "component": "NationsphereEmbassiesThankYou1"
+              }
+            ]
+          },
+          "privacy": {
+            "components": [
+              {
+                "key": "BreadcrumbBanner",
+                "component": "BreadcrumbBanner"
+              },
+              {
+                "key": "LegalPage",
+                "component": "NationsphereEmbassiesLegal1"
+              }
+            ]
+          },
+          "terms": {
+            "components": [
+              {
+                "key": "BreadcrumbBanner",
+                "component": "BreadcrumbBanner"
+              },
+              {
+                "key": "LegalPage",
+                "component": "NationsphereEmbassiesLegal1"
+              }
+            ]
+          },
+          "cookies": {
+            "components": [
+              {
+                "key": "BreadcrumbBanner",
+                "component": "BreadcrumbBanner"
+              },
+              {
+                "key": "LegalPage",
+                "component": "NationsphereEmbassiesLegal1"
+              }
+            ]
+          },
+          "disclaimer": {
+            "components": [
+              {
+                "key": "BreadcrumbBanner",
+                "component": "BreadcrumbBanner"
+              },
+              {
+                "key": "LegalPage",
+                "component": "NationsphereEmbassiesLegal1"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "sections": {
+      "Header": {
+        "variants": {
+          "NationsphereEmbassiesHeader1": {
+            "site": {
+              "siteName": "Nationsphere",
+              "tagline": "Immigration Consultants",
+              "logo": {
+                "light": "/logo.png"
+              },
+              "ctaButton": {
+                "label": "Free Assessment",
+                "href": "/assessment"
+              }
+            },
+            "nav": [
+              {
+                "label": "Home",
+                "href": "/"
+              },
+              {
+                "label": "About",
+                "href": "#",
+                "children": [
+                  {
+                    "label": "About Us",
+                    "href": "/about"
+                  },
+                  {
+                    "label": "Why Choose Us",
+                    "href": "/choose"
+                  },
+                  {
+                    "label": "Mission & Vision",
+                    "href": "/mission"
+                  }
+                ]
+              },
+              {
+                "label": "Services",
+                "href": "#",
+                "children": [
+                  {
+                    "label": "Study Visa Guidance",
+                    "href": "/services/study-visa-guidance"
+                  },
+                  {
+                    "label": "Skilled Work Permits",
+                    "href": "/services/skilled-work-permits"
+                  },
+                  {
+                    "label": "IELTS & Immigration Test Tutoring",
+                    "href": "/services/ielts-immigration-test-tutoring"
+                  },
+                  {
+                    "label": "Permanent Residency (PR)",
+                    "href": "/services/permanent-residency-pr"
+                  },
+                  {
+                    "label": "Business & Investor Visas",
+                    "href": "/services/business-investor-visas"
+                  },
+                  {
+                    "label": "Interview Prep & Documentation",
+                    "href": "/services/interview-prep-documentation"
+                  }
+                ]
+              },
+              {
+                "label": "Our Process",
+                "href": "/process"
+              },
+              {
+                "label": "Blog",
+                "href": "/blog"
+              },
+              {
+                "label": "Contact",
+                "href": "/contact"
+              }
+            ]
+          }
+        }
+      },
+      "Footer": {
+        "variants": {
+          "NationsphereEmbassiesFooter1": {
+            "logoImage": "/logo.png",
+            "siteName": "Nationsphere",
+            "desc": "Trusted immigration and visa consultancy helping students, professionals and families move abroad with confidence.",
+            "columns": [
+              {
+                "title": "Quick Links",
+                "links": [
+                  {
+                    "label": "Testimonials",
+                    "href": "/testimonial"
+                  },
+                  {
+                    "label": "FAQ",
+                    "href": "/faq"
+                  },
+                  {
+                    "label": "Services",
+                    "href": "/services"
+                  },
+                  {
+                    "label": "Our Team",
+                    "href": "/team"
+                  },
+                  {
+                    "label": "Enquiry",
+                    "href": "/enquiry"
+                  },
+                  {
+                    "label": "Contact",
+                    "href": "/contact"
+                  }
+                ]
+              },
+              {
+                "title": "Our Services",
+                "links": [
+                  {
+                    "label": "Study Visa Guidance",
+                    "href": "/services/study-visa-guidance"
+                  },
+                  {
+                    "label": "Skilled Work Permits",
+                    "href": "/services/skilled-work-permits"
+                  },
+                  {
+                    "label": "IELTS & Immigration Test Tutoring",
+                    "href": "/services/ielts-immigration-test-tutoring"
+                  },
+                  {
+                    "label": "Permanent Residency (PR)",
+                    "href": "/services/permanent-residency-pr"
+                  },
+                  {
+                    "label": "Business & Investor Visas",
+                    "href": "/services/business-investor-visas"
+                  },
+                  {
+                    "label": "Interview Prep & Documentation",
+                    "href": "/services/interview-prep-documentation"
+                  }
+                ]
+              }
+            ],
+            "contact": {
+              "title": "Contact Us",
+              "addressLabel": "Visit Us",
+              "address": [
+                "120 Madison Avenue, Suite 1400",
+                "New York, NY 10016, USA"
+              ],
+              "phoneLabel": "Call Us",
+              "phone": {
+                "label": "+1 (000) 000-0000",
+                "href": "tel:+10000000000"
+              },
+              "emailLabel": "Email Us",
+              "email": {
+                "label": "info@example.com",
+                "href": "mailto:info@example.com"
+              },
+              "supportLabel": "24/7 Support"
+            },
+            "socialTitle": "Follow Us",
+            "socialLinks": [
+              {
+                "name": "Facebook",
+                "platform": "facebook",
+                "href": "https://www.facebook.com",
+                "icon": "FaFacebookF"
+              },
+              {
+                "name": "Instagram",
+                "platform": "instagram",
+                "href": "https://www.instagram.com",
+                "icon": "FaInstagram"
+              },
+              {
+                "name": "LinkedIn",
+                "platform": "linkedin",
+                "href": "https://www.linkedin.com",
+                "icon": "FaLinkedinIn"
+              },
+              {
+                "name": "Youtube",
+                "platform": "youtube",
+                "href": "https://www.youtube.com",
+                "icon": "FaYoutube"
+              }
+            ],
+            "copyright": "© 2026 Nationsphere Immigration. All rights reserved. Powered by ",
+            "suffix": "Lestow",
+            "href": "https://www.lestow.com",
+            "legalLinks": [
+              {
+                "label": "Privacy Policy",
+                "href": "/privacy"
+              },
+              {
+                "label": "Terms of Service",
+                "href": "/terms"
+              },
+              {
+                "label": "Disclaimer",
+                "href": "/disclaimer"
+              },
+              {
+                "label": "Cookie Policy",
+                "href": "/cookies"
+              }
+            ]
+          }
+        }
+      },
+      "Banner": {
+        "variants": {
+          "NationsphereEmbassiesBanner1": [
+            {
+              "badge": {
+                "iconName": "line",
+                "label": "GLOBAL IMMIGRATION SOLUTIONS"
+              },
+              "title": "Your Visa.",
+              "highlightedTitle": "Our Commitment.",
+              "titleEnd": "Fast. Trusted. Global.",
+              "desc": "Nationsphere's expert immigration and visa consultancy services — smart, fast and reliable support for international students, families and professionals moving abroad.",
+              "buttons": [
+                {
+                  "label": "Contact Us",
+                  "href": "/contact",
+                  "variant": "primary"
+                },
+                {
+                  "label": "Check Eligibility",
+                  "href": "/assessment",
+                  "variant": "secondary",
+                  "icon": "check"
+                }
+              ],
+              "heroImage": "/img4.webp",
+              "heroImageAlt": "Happy applicants holding passports at an international airport",
+              "features": [
+                {
+                  "iconName": "globe",
+                  "title": "Global Visa",
+                  "subtitle": "Coverage"
+                },
+                {
+                  "iconName": "shield",
+                  "title": "Safe & Secure",
+                  "subtitle": "Processing"
+                },
+                {
+                  "iconName": "file-text",
+                  "title": "Personalized",
+                  "subtitle": "Legal Guidance"
+                },
+                {
+                  "iconName": "headphones",
+                  "title": "24/7",
+                  "subtitle": "Support"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "Services": {
+        "variants": {
+          "NationsphereEmbassiesServices1": {
+            "badge": "Our Services",
+            "titlePrefix": "Complete Immigration & ",
+            "highlightedTitle": "Visa Solutions for You",
+            "description": "Customized visa processing and guidance for students, workers and families, tailored to your destination and goals.",
+            "services": [
+              {
+                "id": "study-visa-guidance",
+                "slug": "study-visa-guidance",
+                "href": "/services/study-visa-guidance",
+                "iconName": "graduation-cap",
+                "image": "/img2.webp",
+                "imageAlt": "Study Visa Guidance",
+                "title": "Study Visa Guidance",
+                "desc": "Students studying on an international campus.",
+                "label": "Learn More"
+              },
+              {
+                "id": "skilled-work-permits",
+                "slug": "skilled-work-permits",
+                "href": "/services/skilled-work-permits",
+                "iconName": "briefcase",
+                "image": "/img3.webp",
+                "imageAlt": "Skilled Work Permits",
+                "title": "Skilled Work Permits",
+                "desc": "Skilled professionals in a modern office.",
+                "label": "Learn More"
+              },
+              {
+                "id": "ielts-immigration-test-tutoring",
+                "slug": "ielts-immigration-test-tutoring",
+                "href": "/services/ielts-immigration-test-tutoring",
+                "iconName": "book-open",
+                "image": "/img4.webp",
+                "imageAlt": "IELTS & Immigration Test Tutoring",
+                "title": "IELTS & Immigration Test Tutoring",
+                "desc": "Play, motivation, student support.",
+                "label": "Learn More"
+              },
+              {
+                "id": "permanent-residency-pr",
+                "slug": "permanent-residency-pr",
+                "href": "/services/permanent-residency-pr",
+                "iconName": "home",
+                "image": "/img5.webp",
+                "imageAlt": "Permanent Residency (PR)",
+                "title": "Permanent Residency (PR)",
+                "desc": "A family from a new home.",
+                "label": "Learn More"
+              },
+              {
+                "id": "business-investor-visas",
+                "slug": "business-investor-visas",
+                "href": "/services/business-investor-visas",
+                "iconName": "building",
+                "image": "/img6.webp",
+                "imageAlt": "Business & Investor Visas",
+                "title": "Business & Investor Visas",
+                "desc": "Entrepreneur shaking hands.",
+                "label": "Learn More"
+              },
+              {
+                "id": "interview-prep-documentation",
+                "slug": "interview-prep-documentation",
+                "href": "/services/interview-prep-documentation",
+                "iconName": "file-text",
+                "image": "/img7.webp",
+                "imageAlt": "Interview Prep & Documentation",
+                "title": "Interview Prep & Documentation",
+                "desc": "Candidate prepping with a consultant.",
+                "label": "Learn More"
+              }
+            ],
+            "servicesDetails": [
+              {
+                "slug": "study-visa-guidance",
+                "overview": "A study permit application is more than an offer letter. We help you build a clear, evidence-led case that connects your chosen program, academic history, finances and plans after graduation.",
+                "stats": [
+                  {
+                    "value": "8,200+",
+                    "label": "Study files reviewed"
+                  },
+                  {
+                    "value": "40+",
+                    "label": "University partners"
+                  },
+                  {
+                    "value": "98%",
+                    "label": "Complete-file rate"
+                  },
+                  {
+                    "value": "12 yrs",
+                    "label": "Advisory experience"
+                  }
+                ],
+                "included": [
+                  {
+                    "icon": "graduation-cap",
+                    "title": "Course and university guidance",
+                    "description": "Compare programs and confirm they support your academic and career goals."
+                  },
+                  {
+                    "icon": "file-check",
+                    "title": "Eligibility assessment",
+                    "description": "Review your academic history, study plan and destination requirements."
+                  },
+                  {
+                    "icon": "wallet",
+                    "title": "Financial documentation",
+                    "description": "Organize proof of funds and supporting financial records."
+                  },
+                  {
+                    "icon": "file-text",
+                    "title": "Document preparation",
+                    "description": "Prepare forms, supporting evidence and a clear statement of purpose."
+                  },
+                  {
+                    "icon": "calendar-check",
+                    "title": "Appointment support",
+                    "description": "Plan biometrics and interview steps with practical preparation."
+                  },
+                  {
+                    "icon": "messages-square",
+                    "title": "Application tracking",
+                    "description": "Get clear updates and guidance as your application progresses."
+                  }
+                ],
+                "steps": [
+                  {
+                    "title": "Free assessment",
+                    "description": "We learn about your education, destination and study goals."
+                  },
+                  {
+                    "title": "Document review",
+                    "description": "Your advisor checks each item against current requirements."
+                  },
+                  {
+                    "title": "Application filing",
+                    "description": "We help prepare a complete, consistent application package."
+                  },
+                  {
+                    "title": "Decision and travel",
+                    "description": "Understand next steps, timelines and pre-departure essentials."
+                  }
+                ],
+                "requirements": [
+                  "Valid passport and identity documents",
+                  "University offer or enrollment confirmation",
+                  "Academic transcripts and certificates",
+                  "Evidence of funds and financial support",
+                  "Study plan and any destination-specific forms"
+                ],
+                "downloadLabel": "Download study guide"
+              },
+              {
+                "slug": "skilled-work-permits",
+                "overview": "Find a work pathway that matches your experience, qualifications and destination. Our advisors help you understand eligibility, prepare supporting evidence and keep employer and applicant documents aligned.",
+                "stats": [
+                  {
+                    "value": "5,600+",
+                    "label": "Work files reviewed"
+                  },
+                  {
+                    "value": "30+",
+                    "label": "Employment pathways"
+                  },
+                  {
+                    "value": "97%",
+                    "label": "Complete-file rate"
+                  },
+                  {
+                    "value": "10 yrs",
+                    "label": "Work visa experience"
+                  }
+                ],
+                "included": [
+                  {
+                    "icon": "briefcase-business",
+                    "title": "Pathway assessment",
+                    "description": "Compare permit routes against your occupation and experience."
+                  },
+                  {
+                    "icon": "badge-check",
+                    "title": "Eligibility review",
+                    "description": "Check role, qualification and destination criteria early."
+                  },
+                  {
+                    "icon": "file-check",
+                    "title": "Employer coordination",
+                    "description": "Keep offer, sponsorship and applicant evidence consistent."
+                  },
+                  {
+                    "icon": "file-text",
+                    "title": "Document preparation",
+                    "description": "Organize work history, credentials and application forms."
+                  },
+                  {
+                    "icon": "calendar-check",
+                    "title": "Appointment planning",
+                    "description": "Prepare for biometrics, interviews and submission dates."
+                  },
+                  {
+                    "icon": "messages-square",
+                    "title": "Case updates",
+                    "description": "Know what has been submitted and what needs attention."
+                  }
+                ],
+                "steps": [
+                  {
+                    "title": "Profile review",
+                    "description": "Share your role, qualifications and intended destination."
+                  },
+                  {
+                    "title": "Route selection",
+                    "description": "Review practical permit options and their requirements."
+                  },
+                  {
+                    "title": "Evidence preparation",
+                    "description": "Gather employer, experience and identity documents."
+                  },
+                  {
+                    "title": "Submission support",
+                    "description": "Check the final file and plan the remaining milestones."
+                  }
+                ],
+                "requirements": [
+                  "Valid passport and identity documents",
+                  "Employment offer or sponsorship details, where required",
+                  "Resume and employment reference letters",
+                  "Education credentials and professional licenses",
+                  "Destination-specific forms and supporting evidence"
+                ],
+                "downloadLabel": "Download work permit guide"
+              },
+              {
+                "slug": "ielts-immigration-test-tutoring",
+                "overview": "Prepare with a focused plan for the language or immigration test you need. We help you understand the test format, identify skill gaps and practice with a realistic schedule.",
+                "stats": [
+                  {
+                    "value": "3,400+",
+                    "label": "Learners supported"
+                  },
+                  {
+                    "value": "4",
+                    "label": "Core language skills"
+                  },
+                  {
+                    "value": "92%",
+                    "label": "Reach target bands*"
+                  },
+                  {
+                    "value": "1:1",
+                    "label": "Personal study plans"
+                  }
+                ],
+                "included": [
+                  {
+                    "icon": "book-open",
+                    "title": "Starting-level review",
+                    "description": "Identify strengths and the areas that need focused practice."
+                  },
+                  {
+                    "icon": "target",
+                    "title": "Score planning",
+                    "description": "Set realistic targets based on your application requirements."
+                  },
+                  {
+                    "icon": "headphones",
+                    "title": "Listening practice",
+                    "description": "Build accuracy with timed exercises and review."
+                  },
+                  {
+                    "icon": "messages-square",
+                    "title": "Speaking coaching",
+                    "description": "Practice clear, structured answers with feedback."
+                  },
+                  {
+                    "icon": "file-text",
+                    "title": "Writing feedback",
+                    "description": "Improve organization, task response and language control."
+                  },
+                  {
+                    "icon": "calendar-check",
+                    "title": "Test-day readiness",
+                    "description": "Make a study schedule and prepare for test-day logistics."
+                  }
+                ],
+                "steps": [
+                  {
+                    "title": "Set your target",
+                    "description": "Confirm the test type, deadline and required score."
+                  },
+                  {
+                    "title": "Find your baseline",
+                    "description": "Complete a short diagnostic across the test sections."
+                  },
+                  {
+                    "title": "Practice with feedback",
+                    "description": "Work through focused exercises and review progress."
+                  },
+                  {
+                    "title": "Prepare for test day",
+                    "description": "Rehearse timing, format and practical test-day details."
+                  }
+                ],
+                "requirements": [
+                  "Your target test and required score",
+                  "A planned test date or application deadline",
+                  "Recent practice results, if available",
+                  "Weekly time available for preparation",
+                  "A device and quiet space for online sessions"
+                ],
+                "downloadLabel": "Get a study plan"
+              },
+              {
+                "slug": "permanent-residency-pr",
+                "overview": "Permanent residency pathways vary by country, occupation and personal circumstances. We help you compare your options, understand the evidence needed and plan a complete application.",
+                "stats": [
+                  {
+                    "value": "4,900+",
+                    "label": "Residency cases assessed"
+                  },
+                  {
+                    "value": "18+",
+                    "label": "PR pathways reviewed"
+                  },
+                  {
+                    "value": "96%",
+                    "label": "Complete-file rate"
+                  },
+                  {
+                    "value": "11 yrs",
+                    "label": "Migration experience"
+                  }
+                ],
+                "included": [
+                  {
+                    "icon": "globe-2",
+                    "title": "Pathway comparison",
+                    "description": "Explore available routes for your destination and profile."
+                  },
+                  {
+                    "icon": "badge-check",
+                    "title": "Points and eligibility review",
+                    "description": "Understand selection criteria and possible gaps."
+                  },
+                  {
+                    "icon": "briefcase-business",
+                    "title": "Work history assessment",
+                    "description": "Organize evidence of your occupation and experience."
+                  },
+                  {
+                    "icon": "file-check",
+                    "title": "Credential guidance",
+                    "description": "Plan assessments, translations and verification steps."
+                  },
+                  {
+                    "icon": "users",
+                    "title": "Family application support",
+                    "description": "Coordinate supporting information for accompanying family."
+                  },
+                  {
+                    "icon": "messages-square",
+                    "title": "Application monitoring",
+                    "description": "Track milestones and respond to requests for information."
+                  }
+                ],
+                "steps": [
+                  {
+                    "title": "Eligibility assessment",
+                    "description": "Review your background and identify potential routes."
+                  },
+                  {
+                    "title": "Evidence planning",
+                    "description": "Build a checklist for identity, work and family records."
+                  },
+                  {
+                    "title": "Application preparation",
+                    "description": "Complete forms and check supporting documents for consistency."
+                  },
+                  {
+                    "title": "Submission follow-up",
+                    "description": "Monitor progress and prepare for any further requests."
+                  }
+                ],
+                "requirements": [
+                  "Valid passports and identity records",
+                  "Education and credential assessment documents",
+                  "Employment references and work history",
+                  "Language test results, if required",
+                  "Police, medical and family documents when requested"
+                ],
+                "downloadLabel": "Download PR checklist"
+              },
+              {
+                "slug": "business-investor-visas",
+                "overview": "Business and investor visa programs ask for a clear account of your experience, funds and commercial plan. We help you understand the route and prepare supporting records in a coherent, verifiable file.",
+                "stats": [
+                  {
+                    "value": "1,200+",
+                    "label": "Business profiles reviewed"
+                  },
+                  {
+                    "value": "15+",
+                    "label": "Investor routes assessed"
+                  },
+                  {
+                    "value": "95%",
+                    "label": "Evidence-ready files"
+                  },
+                  {
+                    "value": "9 yrs",
+                    "label": "Business visa experience"
+                  }
+                ],
+                "included": [
+                  {
+                    "icon": "building-2",
+                    "title": "Program assessment",
+                    "description": "Compare business routes with your goals and destination."
+                  },
+                  {
+                    "icon": "briefcase-business",
+                    "title": "Business background review",
+                    "description": "Organize ownership, management and commercial experience."
+                  },
+                  {
+                    "icon": "wallet",
+                    "title": "Source-of-funds planning",
+                    "description": "Prepare clear records showing the origin and availability of funds."
+                  },
+                  {
+                    "icon": "file-text",
+                    "title": "Business plan review",
+                    "description": "Check that your plan addresses program and market criteria."
+                  },
+                  {
+                    "icon": "file-check",
+                    "title": "Compliance document audit",
+                    "description": "Review corporate, tax and financial records for consistency."
+                  },
+                  {
+                    "icon": "messages-square",
+                    "title": "Advisor coordination",
+                    "description": "Keep application milestones and required actions visible."
+                  }
+                ],
+                "steps": [
+                  {
+                    "title": "Business profile review",
+                    "description": "Discuss your experience, investment goals and target location."
+                  },
+                  {
+                    "title": "Program comparison",
+                    "description": "Review eligibility, commitments and evidence requirements."
+                  },
+                  {
+                    "title": "File preparation",
+                    "description": "Build a documented case with financial and business records."
+                  },
+                  {
+                    "title": "Submission planning",
+                    "description": "Confirm the application sequence and follow-up steps."
+                  }
+                ],
+                "requirements": [
+                  "Passport and identity records",
+                  "Business ownership and management evidence",
+                  "Financial statements and source-of-funds records",
+                  "Business or investment plan",
+                  "Destination-specific forms and supporting documents"
+                ],
+                "downloadLabel": "Request the business visa guide"
+              },
+              {
+                "slug": "interview-prep-documentation",
+                "overview": "A well-prepared interview starts with a consistent application file and calm, honest answers. We help you understand the appointment, organize documents and practice explaining your plans clearly.",
+                "stats": [
+                  {
+                    "value": "6,700+",
+                    "label": "Applicants prepared"
+                  },
+                  {
+                    "value": "25+",
+                    "label": "Appointment types covered"
+                  },
+                  {
+                    "value": "99%",
+                    "label": "Document checklist accuracy"
+                  },
+                  {
+                    "value": "1:1",
+                    "label": "Practice sessions"
+                  }
+                ],
+                "included": [
+                  {
+                    "icon": "file-check",
+                    "title": "Document checklist",
+                    "description": "Confirm what to bring and how to organize it."
+                  },
+                  {
+                    "icon": "messages-square",
+                    "title": "Mock interview",
+                    "description": "Practice clear, truthful responses to common questions."
+                  },
+                  {
+                    "icon": "badge-check",
+                    "title": "Consistency review",
+                    "description": "Compare your answers with the application and evidence."
+                  },
+                  {
+                    "icon": "calendar-check",
+                    "title": "Appointment planning",
+                    "description": "Understand timing, location and arrival requirements."
+                  },
+                  {
+                    "icon": "file-text",
+                    "title": "Form and letter review",
+                    "description": "Check supporting statements and key application details."
+                  },
+                  {
+                    "icon": "shield-check",
+                    "title": "Confidence coaching",
+                    "description": "Learn to respond directly without guessing or overexplaining."
+                  }
+                ],
+                "steps": [
+                  {
+                    "title": "Review the appointment",
+                    "description": "Understand the purpose, format and document instructions."
+                  },
+                  {
+                    "title": "Audit your file",
+                    "description": "Check the application and supporting documents together."
+                  },
+                  {
+                    "title": "Practice answers",
+                    "description": "Rehearse likely questions and receive practical feedback."
+                  },
+                  {
+                    "title": "Get interview-ready",
+                    "description": "Confirm your checklist and plan for the appointment day."
+                  }
+                ],
+                "requirements": [
+                  "Appointment notice and application copy",
+                  "Current passport and identity documents",
+                  "Supporting evidence relevant to your visa type",
+                  "A summary of your travel, study or work plans",
+                  "Any instructions issued by the embassy or consulate"
+                ],
+                "downloadLabel": "Download interview checklist"
+              }
+            ],
+            "breadcrumb": {
+              "title": "Services",
+              "homeLabel": "Home",
+              "homeHref": "/",
+              "current": "Services",
+              "image": "/img3.webp",
+              "imageAlt": "Immigration consultant guiding an applicant"
+            },
+            "detailLabels": {
+              "sidebarTitle": "Our services",
+              "eyebrow": "Visa and consular support",
+              "overviewTitle": "Overview",
+              "includedTitle": "What is included",
+              "stepsTitle": "How it works",
+              "requirementsTitle": "Typical requirements",
+              "requirementsNote": "Requirements vary by destination and individual circumstances. Always verify the latest instructions from the relevant authority.",
+              "planCardTitle": "Plan your next step",
+              "planCardDescription": "Get a clear checklist and a personal review of your options.",
+              "advisorCardTitle": "Talk to an advisor",
+              "advisorCardDescription": "Get a practical answer about the steps and documents for your case.",
+              "advisorCardCtaLabel": "Book a free call",
+              "advisorCardCtaHref": "/contact",
+              "statsAriaLabel": "Service statistics",
+              "planCardCtaHref": "/assessment"
+            }
+          }
+        }
+      },
+      "StatusTracker": {
+        "variants": {
+          "NationsphereEmbassiesStatusTracker1": {
+            "badge": "Track Your Journey",
+            "title": "Real-Time Visa & Application Status Tracker",
+            "description": "Enter your tracking number or application ID to see the latest update on your application.",
+            "inputPlaceholder": "Track Your Application",
+            "button": {
+              "label": "Track Status",
+              "href": "/track-status",
+              "icon": "search"
+            },
+            "mapImage": "/trackerimage.png",
+            "mapImageAlt": "World map showing global visa destinations",
+            "features": [
+              {
+                "id": "feature-1",
+                "iconName": "globe",
+                "title": "Global Coverage",
+                "subtitle": "100+ Destinations"
+              },
+              {
+                "id": "feature-2",
+                "iconName": "shield",
+                "title": "Secure Updates",
+                "subtitle": "Encrypted Tracking"
+              },
+              {
+                "id": "feature-3",
+                "iconName": "clock",
+                "title": "Instant Alerts",
+                "subtitle": "24/7 Live Status"
+              },
+              {
+                "id": "feature-4",
+                "iconName": "file-check",
+                "title": "Stage Verification",
+                "subtitle": "Clear Milestones"
+              }
+            ],
+            "pins": [],
+            "titlePrefix": "Real-Time Visa & Application ",
+            "highlightedTitle": "Status Tracker"
+          }
+        }
+      },
+      "About": {
+        "variants": {
+          "NationsphereEmbassiesAbout1": {
+            "badge": "Dream Journey",
+            "title": "Connecting Dreams Across Borders",
+            "desc": "With expert guidance and ongoing support, we help applicants and families turn their goal of living, studying and working abroad into reality. Our licensed consultants bring years of hands-on experience across study, work, business, and family visa categories. We take the time to understand your unique goals and craft a clear, personalized roadmap for your journey.",
+            "image": "/img7.webp",
+            "imageAlt": "Graduates celebrating their study abroad success",
+            "stats": [
+              {
+                "id": "families",
+                "number": "15",
+                "suffix": "K+",
+                "label": "Happy Families"
+              },
+              {
+                "id": "countries",
+                "number": "100",
+                "suffix": "+",
+                "label": "Countries"
+              },
+              {
+                "id": "success",
+                "number": "99",
+                "suffix": "%",
+                "label": "Success Rate"
+              }
+            ],
+            "button": {
+              "label": "Read More",
+              "href": "/about"
+            },
+            "titlePrefix": "Connecting Dreams ",
+            "highlightedTitle": "Across Borders",
+            "breadcrumb": {
+              "title": "About Us",
+              "homeLabel": "Home",
+              "homeHref": "/",
+              "current": "About Us",
+              "image": "/img5.webp",
+              "imageAlt": "Nationsphere immigration team"
+            }
+          }
+        }
+      },
+      "Testimonial": {
+        "variants": {
+          "NationsphereEmbassiesTestimonial1": {
+            "badge": "Our Testimonials",
+            "title": "What Our Clients Say",
+            "description": "Real stories from applicants and families who trusted Nationsphere with their journey.",
+            "testimonialItems": [
+              {
+                "id": 1,
+                "name": "Brandon Cooper",
+                "role": "Visa Applicant",
+                "image": "/people/person6.webp",
+                "quote": "Nationsphere has been a game changer for our family. The team is professional, responsive and always kept us informed. Highly recommended!",
+                "rating": 5
+              },
+              {
+                "id": 2,
+                "name": "Jessica Miller",
+                "role": "Study Visa Client",
+                "image": "/people/person-3.webp",
+                "quote": "The study visa process felt overwhelming until I found Nationsphere. Emily guided me step by step and my visa was approved on the first try.",
+                "rating": 5
+              },
+              {
+                "id": 3,
+                "name": "Michael Thompson",
+                "role": "Work Permit Applicant",
+                "image": "/people/person-1.webp",
+                "quote": "Professional, honest, and fast. The team handled my work permit application flawlessly and kept me updated throughout the process.",
+                "rating": 5
+              },
+              {
+                "id": 4,
+                "name": "Olivia Bennett",
+                "role": "Permanent Residency Client",
+                "image": "/people/person-4.webp",
+                "quote": "The PR process felt complex until our advisor mapped every step for us. Clear timelines, honest advice, and constant updates made all the difference.",
+                "rating": 5
+              },
+              {
+                "id": 5,
+                "name": "Ethan Walker",
+                "role": "Business Visa Applicant",
+                "image": "/people/person-2.webp",
+                "quote": "Our investor visa file was handled with real precision. Every document was reviewed twice and the communication was excellent throughout.",
+                "rating": 5
+              },
+              {
+                "id": 6,
+                "name": "Ava Robinson",
+                "role": "IELTS Test Prep Student",
+                "image": "/people/person-5.webp",
+                "quote": "I improved my band score in eight weeks. The mock tests and personal feedback were practical, focused, and exactly what I needed.",
+                "rating": 5
+              }
+            ],
+            "titlePrefix": "What Our ",
+            "highlightedTitle": "Clients Say",
+            "breadcrumb": {
+              "title": "Testimonials",
+              "homeLabel": "Home",
+              "homeHref": "/",
+              "current": "Testimonials",
+              "image": "/img6.webp",
+              "imageAlt": "Happy Nationsphere clients"
+            }
+          }
+        }
+      },
+      "Destinations": {
+        "variants": {
+          "NationsphereEmbassiesDestinations1": {
+            "badge": "Immigration Destinations",
+            "title": "Top Immigration Destinations We Serve",
+            "description": "We proudly provide immigration solutions across a wide range of countries with tailored, regulation-compliant support.",
+            "items": [
+              {
+                "id": "canada",
+                "flag": "ca",
+                "name": "Canada"
+              },
+              {
+                "id": "usa",
+                "flag": "us",
+                "name": "USA"
+              },
+              {
+                "id": "uk",
+                "flag": "gb",
+                "name": "UK"
+              },
+              {
+                "id": "australia",
+                "flag": "au",
+                "name": "Australia"
+              },
+              {
+                "id": "germany",
+                "flag": "de",
+                "name": "Germany"
+              },
+              {
+                "id": "ireland",
+                "flag": "ie",
+                "name": "Ireland"
+              },
+              {
+                "id": "new-zealand",
+                "flag": "nz",
+                "name": "New Zealand"
+              },
+              {
+                "id": "france",
+                "flag": "fr",
+                "name": "France"
+              },
+              {
+                "id": "singapore",
+                "flag": "sg",
+                "name": "Singapore"
+              },
+              {
+                "id": "uae",
+                "flag": "ae",
+                "name": "UAE"
+              }
+            ],
+            "titlePrefix": "Top Immigration ",
+            "highlightedTitle": "Destinations We Serve"
+          }
+        }
+      },
+      "CtaBanner": {
+        "variants": {
+          "NationsphereEmbassiesCtaBanner1": {
+            "badge": "For Experience",
+            "title": "Your Dream Destination Is Just a Click Away",
+            "description": "We guide your journey from first step to arrival, so you can reach your goal with confidence.",
+            "image": {
+              "src": "/img9.webp",
+              "alt": "Traveller with passport looking at a plane at sunset"
+            },
+            "buttons": [
+              {
+                "label": "Contact Us",
+                "href": "/contact",
+                "variant": "primary"
+              },
+              {
+                "label": "About us",
+                "href": "/about",
+                "variant": "secondary"
+              }
+            ],
+            "titlePrefix": "Your Dream Destination ",
+            "highlightedTitle": "Is Just a Click Away"
+          }
+        }
+      },
+      "Blog": {
+        "variants": {
+          "NationsphereEmbassiesBlog1": {
+            "badge": "Latest Tips and News",
+            "title": "Latest Immigration News, Visa Tips & Test Prep Guides",
+            "description": "Stay informed with immigration updates, visa policies and test preparation guides.",
+            "blogs": [
+              {
+                "id": "blog-1",
+                "slug": "immigration-vs-migration-explained",
+                "image": "/img8.webp",
+                "imageAlt": "Immigration vs Migration: Key Differences Explained",
+                "category": "Immigration",
+                "date": "Dec 10, 2026",
+                "title": "Immigration vs Migration: Key Differences Explained",
+                "desc": "Understand how the two terms differ and what each means for your visa planning.",
+                "href": "/blog/immigration-vs-migration-explained",
+                "buttonLabel": "Read More"
+              },
+              {
+                "id": "blog-2",
+                "slug": "latest-visa-policies-update",
+                "image": "/img9.webp",
+                "imageAlt": "Latest Visa Policies Every Applicant Should Know",
+                "category": "Visa Policies",
+                "date": "Dec 4, 2026",
+                "title": "Latest Visa Policies Every Applicant Should Know",
+                "desc": "A clear summary of recent visa rule changes and how they may affect your application.",
+                "href": "/blog/latest-visa-policies-update",
+                "buttonLabel": "Read More"
+              },
+              {
+                "id": "blog-3",
+                "slug": "ielts-prep-tips",
+                "image": "/img10.webp",
+                "imageAlt": "IELTS Prep: Practical Tips to Boost Your Band Score",
+                "category": "Test Prep",
+                "date": "Nov 26, 2026",
+                "title": "IELTS Prep: Practical Tips to Boost Your Band Score",
+                "desc": "Proven preparation strategies for every IELTS section, from listening to writing.",
+                "href": "/blog/ielts-prep-tips",
+                "buttonLabel": "Read More"
+              },
+              {
+                "id": "blog-4",
+                "slug": "study-permit-checklist",
+                "image": "/img13.webp",
+                "imageAlt": "Complete study permit application checklist",
+                "category": "Study Abroad",
+                "date": "Nov 18, 2026",
+                "title": "Complete Study Permit Checklist for First-Time Applicants",
+                "desc": "A practical checklist of academics, funds, and documents before you file.",
+                "href": "/blog/study-permit-checklist",
+                "buttonLabel": "Read More"
+              },
+              {
+                "id": "blog-5",
+                "slug": "work-permit-common-mistakes",
+                "image": "/img14.webp",
+                "imageAlt": "Avoiding common work permit application mistakes",
+                "category": "Work Permits",
+                "date": "Nov 9, 2026",
+                "title": "Five Work Permit Mistakes That Delay Applications",
+                "desc": "Avoid the small documentation errors that often cause avoidable delays.",
+                "href": "/blog/work-permit-common-mistakes",
+                "buttonLabel": "Read More"
+              },
+              {
+                "id": "blog-6",
+                "slug": "life-after-visa-approval",
+                "image": "/img15.webp",
+                "imageAlt": "Planning life after visa approval",
+                "category": "Settlement",
+                "date": "Oct 30, 2026",
+                "title": "Your First 30 Days After Visa Approval",
+                "desc": "A simple settlement plan for housing, banking, and your first week abroad.",
+                "href": "/blog/life-after-visa-approval",
+                "buttonLabel": "Read More"
+              }
+            ],
+            "blogDetails": [
+              {
+                "slug": "immigration-vs-migration-explained",
+                "intro": "The words immigration and migration are often used interchangeably, but they describe different perspectives on a move across borders. Knowing the distinction helps you find the right information and describe your plans accurately.",
+                "quote": "The same journey can be migration from one perspective and immigration from another.",
+                "sections": [
+                  {
+                    "title": "What does migration mean?",
+                    "paragraphs": [
+                      "Migration is the broad movement of people from one place to another, within a country or across an international border. It may be temporary or permanent and can happen for work, study, family or safety.",
+                      "The term describes movement itself, rather than a specific visa or legal status."
+                    ]
+                  },
+                  {
+                    "title": "What does immigration mean?",
+                    "paragraphs": [
+                      "Immigration describes entering another country to live there, temporarily or permanently. The destination country's rules determine which visa, permit or residence status applies.",
+                      "A person may be an immigrant in the country they move to and an emigrant from the country they leave."
+                    ]
+                  },
+                  {
+                    "title": "Why the difference matters for your plans",
+                    "paragraphs": [
+                      "Visa applications use precise categories. Start with the purpose and length of your stay, then check the official requirements for that route instead of relying on general terminology.",
+                      "An advisor can help you identify the right process, but only the relevant government authority decides an application."
+                    ]
+                  }
+                ],
+                "takeaways": [
+                  "Migration is the broad term for movement.",
+                  "Immigration focuses on entering a destination country.",
+                  "Use the official visa category when researching requirements.",
+                  "Check government sources for current rules."
+                ],
+                "readTime": "5 min read"
+              },
+              {
+                "slug": "latest-visa-policies-update",
+                "intro": "Visa rules can change with little notice, and a policy update may affect eligibility, document lists or processing steps. A reliable review starts with the official source and the date the change takes effect.",
+                "quote": "Before changing your plans, verify what changed, who it applies to and when it starts.",
+                "sections": [
+                  {
+                    "title": "Start with the official announcement",
+                    "paragraphs": [
+                      "Look for updates on the immigration department, embassy or consulate website responsible for your application. News coverage can help explain a change, but the official notice defines the rule.",
+                      "Check whether the announcement is a proposal, a rule already in force or guidance for a particular applicant group."
+                    ]
+                  },
+                  {
+                    "title": "Check who is affected",
+                    "paragraphs": [
+                      "Some changes apply only to new applications, specific nationalities, visa categories or filing dates. Read the transition provisions and eligibility notes before assuming a rule applies to your case.",
+                      "If an application is already in progress, review the instructions for existing applicants and keep copies of any notices received."
+                    ]
+                  },
+                  {
+                    "title": "Update your checklist carefully",
+                    "paragraphs": [
+                      "Replace outdated checklists with the current official list and confirm form versions, fees and appointment instructions. Avoid submitting extra or conflicting documents unless they are requested.",
+                      "When your situation is unclear, get qualified advice before taking an irreversible step."
+                    ]
+                  }
+                ],
+                "takeaways": [
+                  "Use official government and consular sources.",
+                  "Confirm the effective date and applicant group.",
+                  "Check whether forms, fees or evidence changed.",
+                  "Keep dated copies of important instructions."
+                ],
+                "readTime": "5 min read"
+              },
+              {
+                "slug": "ielts-prep-tips",
+                "intro": "A strong IELTS preparation plan is specific, repeatable and based on the test format. Start by checking the score you actually need, then use practice results to decide where your time will make the biggest difference.",
+                "quote": "Consistent, reviewed practice is more useful than doing many mock tests without learning from them.",
+                "sections": [
+                  {
+                    "title": "Set a clear score goal",
+                    "paragraphs": [
+                      "Confirm which test version you need and the minimum score for each skill. Some applications set a separate threshold for listening, reading, writing and speaking.",
+                      "Work backward from your test date and plan manageable weekly sessions."
+                    ]
+                  },
+                  {
+                    "title": "Practice each skill deliberately",
+                    "paragraphs": [
+                      "Use timed exercises to learn pacing, then review every answer. For writing, practice planning and structure; for speaking, record short responses and notice clarity, relevance and fluency.",
+                      "Use official sample materials where possible so question style and timing are familiar."
+                    ]
+                  },
+                  {
+                    "title": "Review mistakes and protect test-day focus",
+                    "paragraphs": [
+                      "Keep a short error log to spot repeated issues and revisit them each week. A full practice test is useful periodically, but targeted review should guide the work between tests.",
+                      "Confirm your booking details, identification requirements and test-day arrival instructions before the exam."
+                    ]
+                  }
+                ],
+                "takeaways": [
+                  "Check the exact score requirement first.",
+                  "Set a realistic study schedule.",
+                  "Use timed practice and review mistakes.",
+                  "Confirm the test provider's instructions."
+                ],
+                "readTime": "5 min read"
+              },
+              {
+                "slug": "study-permit-checklist",
+                "intro": "A study permit application is easier to manage when you plan documents early and make sure they tell one consistent story. Requirements vary by destination, so treat this as a preparation framework and confirm the current official checklist.",
+                "quote": "A complete file is not just a stack of documents; each item should support a clear, consistent application.",
+                "sections": [
+                  {
+                    "title": "Confirm your enrollment details",
+                    "paragraphs": [
+                      "Keep your admission or enrollment confirmation, program information and any tuition receipts together. Check that the program dates and institution details match your application.",
+                      "If your plans change, review whether you need updated documents before filing."
+                    ]
+                  },
+                  {
+                    "title": "Prepare academic and financial evidence",
+                    "paragraphs": [
+                      "Gather transcripts, certificates and translations where required. Financial evidence should be current, traceable and sufficient for the requirements that apply to your situation.",
+                      "Make sure names, dates and amounts are consistent across your records and forms."
+                    ]
+                  },
+                  {
+                    "title": "Write a focused study plan",
+                    "paragraphs": [
+                      "Explain why the program fits your background and goals, and show that you understand the study and visa conditions. Keep the explanation factual and supported by your documents.",
+                      "Before submitting, compare every form and attachment against the official checklist and save a copy of the complete file."
+                    ]
+                  }
+                ],
+                "takeaways": [
+                  "Use the destination's latest official checklist.",
+                  "Match program dates and details across records.",
+                  "Document funds clearly and consistently.",
+                  "Keep a copy of everything submitted."
+                ],
+                "readTime": "5 min read"
+              },
+              {
+                "slug": "work-permit-common-mistakes",
+                "intro": "Small gaps in a work permit file can create avoidable questions or delays. A careful final review helps make sure the application, employer information and supporting evidence tell the same story.",
+                "quote": "Review consistency as carefully as completeness: mismatched dates and job details invite questions.",
+                "sections": [
+                  {
+                    "title": "Unclear role or employer information",
+                    "paragraphs": [
+                      "Check that job title, duties, work location and dates are consistent in the offer, forms and supporting letters. Use the same clear wording where documents describe the same fact.",
+                      "Confirm whether the employer must complete a separate sponsorship or labor-market step."
+                    ]
+                  },
+                  {
+                    "title": "Incomplete work history",
+                    "paragraphs": [
+                      "List employment periods accurately and explain gaps when the form or instructions request it. Supporting references should confirm dates, duties and employer details.",
+                      "Do not overstate experience or use duties that do not reflect your actual work."
+                    ]
+                  },
+                  {
+                    "title": "Outdated forms and last-minute filing",
+                    "paragraphs": [
+                      "Check the current form edition, fee and submission instructions on the official site. Leave time to obtain translations, certifications or appointments if needed.",
+                      "Keep proof of submission and monitor the official channel for follow-up requests."
+                    ]
+                  }
+                ],
+                "takeaways": [
+                  "Keep job details consistent across documents.",
+                  "Use accurate employment dates and duties.",
+                  "Verify current forms, fees and instructions.",
+                  "Leave time for translations and appointments."
+                ],
+                "readTime": "5 min read"
+              },
+              {
+                "slug": "life-after-visa-approval",
+                "intro": "Visa approval is an exciting milestone, but there are still practical steps before and after you travel. A short arrival plan can make the first weeks more predictable and help you meet any conditions attached to your status.",
+                "quote": "Before you depart, know what your visa allows, when it expires and what you must do after arrival.",
+                "sections": [
+                  {
+                    "title": "Read your approval and travel documents",
+                    "paragraphs": [
+                      "Confirm the visa validity period, number of entries and any conditions shown in your documents. Check whether you need a separate permit or travel authorization before departure.",
+                      "Keep digital and printed copies of important approvals in a secure place."
+                    ]
+                  },
+                  {
+                    "title": "Plan the first essentials",
+                    "paragraphs": [
+                      "Arrange your first accommodation, airport transfer and a way to contact your school, employer or host. Carry key documents in your hand luggage rather than checked baggage.",
+                      "Research local health coverage, banking and communication options before you arrive."
+                    ]
+                  },
+                  {
+                    "title": "Understand arrival and status conditions",
+                    "paragraphs": [
+                      "At the border, answer questions truthfully and provide documents if requested. After arrival, follow any registration, enrollment or address-reporting requirements that apply.",
+                      "Keep track of expiry dates and seek qualified advice before changing your study, work or travel plans."
+                    ]
+                  }
+                ],
+                "takeaways": [
+                  "Review visa dates and conditions before departure.",
+                  "Keep key documents accessible and secure.",
+                  "Plan accommodation and arrival logistics.",
+                  "Track post-arrival requirements and expiry dates."
+                ],
+                "readTime": "5 min read"
+              }
+            ],
+            "moreButton": {
+              "label": "View Articles",
+              "href": "/blog"
+            },
+            "titlePrefix": "Latest Immigration News, Visa ",
+            "highlightedTitle": "Tips & Test Prep Guides",
+            "breadcrumb": {
+              "title": "Blog",
+              "homeLabel": "Home",
+              "homeHref": "/",
+              "current": "Blog",
+              "image": "/img5.webp",
+              "imageAlt": "Immigration news and visa guides"
+            },
+            "detailLabels": {
+              "readTime": "5 min read",
+              "keyTakeawaysTitle": "Key takeaways",
+              "advisorCtaLabel": "Talk to an advisor",
+              "advisorCtaHref": "/assessment",
+              "recentArticlesTitle": "Recent articles"
+            }
+          }
+        }
+      },
+      "WhyChooseUs": {
+        "variants": {
+          "NationsphereEmbassiesWhyChooseUs1": {
+            "badge": "Why choose us",
+            "title": "Built on the details embassies check first",
+            "titlePrefix": "Built on the details",
+            "highlightedTitle": "embassies check first",
+            "description": "Every file we send is reviewed against the consulate's own checklist, so fewer applications come back for corrections.",
+            "stats": [
+              {
+                "id": "stat-1",
+                "value": "15K+",
+                "label": "Families guided to approval"
+              },
+              {
+                "id": "stat-2",
+                "value": "100+",
+                "label": "Countries and consulates served"
+              },
+              {
+                "id": "stat-3",
+                "value": "99%",
+                "label": "Applications filed without rework"
+              },
+              {
+                "id": "stat-4",
+                "value": "12 yrs",
+                "label": "Of consular practice"
+              }
+            ],
+            "features": [
+              {
+                "id": "feature-1",
+                "iconName": "shield-check",
+                "title": "Secure document handling",
+                "desc": "Passports and records are encrypted and only seen by your assigned advisor.",
+                "tag": "Encrypted"
+              },
+              {
+                "id": "feature-2",
+                "iconName": "scale",
+                "title": "Licensed legal advisors",
+                "desc": "Certified immigration lawyers sign off on every application.",
+                "tag": "Certified"
+              },
+              {
+                "id": "feature-3",
+                "iconName": "clock",
+                "title": "Priority, tracked processing",
+                "desc": "See each stage of your file live, from review to embassy submission.",
+                "tag": "Live status"
+              },
+              {
+                "id": "feature-4",
+                "iconName": "headphones",
+                "title": "Support in your time zone",
+                "desc": "Talk to a real person by phone, chat or video, in your language.",
+                "tag": "24/7"
+              }
+            ],
+            "breadcrumb": {
+              "title": "Why Choose Us",
+              "highlightedWord": "Us",
+              "homeLabel": "Home",
+              "homeHref": "/",
+              "current": "Why Choose Us",
+              "image": "/img5.webp",
+              "imageAlt": "Why choose Nationsphere immigration advisors"
+            }
+          }
+        }
+      },
+      "MissionVision": {
+        "variants": {
+          "NationsphereEmbassiesMissionVision1": {
+            "mission": {
+              "badge": "Our mission",
+              "subtitle": "How we support applicants every day",
+              "title": "Clear guidance and honest answers",
+              "titlePrefix": "Clear guidance and",
+              "highlightedTitle": "honest answers",
+              "description": "We exist to take the confusion out of embassy and consulate procedures, so no applicant has to guess what happens next.",
+              "points": [
+                "Plain-language requirements",
+                "Realistic timelines and costs",
+                "No promises we cannot keep"
+              ],
+              "commitments": [
+                {
+                  "label": "Document Audit",
+                  "detail": "Line-by-line eligibility and checklist review before filing."
+                },
+                {
+                  "label": "Fee Breakdown",
+                  "detail": "Government, consular, and advisory charges separated clearly."
+                }
+              ],
+              "quote": "Honest eligibility checks save months of avoidable rejections."
+            },
+            "vision": {
+              "badge": "Our vision",
+              "subtitle": "The standard we are building toward",
+              "title": "A world where borders feel closer",
+              "titlePrefix": "A world where",
+              "highlightedTitle": "borders feel closer",
+              "description": "Visa and consular services that are transparent, accessible and calm for everyone who needs them.",
+              "pillars": [
+                "Transparent",
+                "Accessible",
+                "Human"
+              ],
+              "milestones": [
+                {
+                  "metric": "100%",
+                  "label": "Checklist Clarity"
+                },
+                {
+                  "metric": "24/7",
+                  "label": "Status Visibility"
+                },
+                {
+                  "metric": "0",
+                  "label": "Hidden Fees"
+                }
+              ],
+              "image": "/img4.webp",
+              "imageAlt": "Travelers walking through a glass airport terminal",
+              "imageCaption": "Calm, structured cross-border journeys from first inquiry to arrival."
+            },
+            "centerIcon": "compass",
+            "breadcrumb": {
+              "title": "Mission & Vision",
+              "highlightedWord": "Vision",
+              "homeLabel": "Home",
+              "homeHref": "/",
+              "current": "Mission & Vision",
+              "image": "/img5.webp",
+              "imageAlt": "Nationsphere mission and vision"
+            }
+          }
+        }
+      },
+      "Team": {
+        "variants": {
+          "NationsphereEmbassiesTeam1": {
+            "badge": "Our team",
+            "headerLabel": "CONSULAR TEAM",
+            "members": [
+              {
+                "id": "member-1",
+                "slug": "james-carter",
+                "name": "James Carter",
+                "role": "Head of Immigration Law",
+                "image": "/people/person-1.webp",
+                "bio": "Oversees complex visa files, compliance reviews, and embassy liaison for high-stakes applications.",
+                "experience": "12+ Years",
+                "email": "info@example.com",
+                "specialties": [
+                  "Study & Work Visas",
+                  "Appeals",
+                  "Embassy Liaison"
+                ],
+                "socials": [
+                  {
+                    "platform": "facebook",
+                    "href": "https://www.facebook.com"
+                  },
+                  {
+                    "platform": "instagram",
+                    "href": "https://www.instagram.com"
+                  },
+                  {
+                    "platform": "linkedin",
+                    "href": "https://www.linkedin.com"
+                  },
+                  {
+                    "platform": "youtube",
+                    "href": "https://www.youtube.com"
+                  }
+                ]
+              },
+              {
+                "id": "member-2",
+                "slug": "sarah-miller",
+                "name": "Sarah Miller",
+                "role": "Senior Visa Consultant",
+                "image": "/people/person-5.webp",
+                "bio": "Specializes in skilled migration and work permit routes with a clear, document-first approach.",
+                "experience": "9+ Years",
+                "email": "info@example.com",
+                "specialties": [
+                  "Express Entry",
+                  "H-1B & Work Permits",
+                  "PR Strategy"
+                ],
+                "socials": [
+                  {
+                    "platform": "facebook",
+                    "href": "https://www.facebook.com"
+                  },
+                  {
+                    "platform": "instagram",
+                    "href": "https://www.instagram.com"
+                  },
+                  {
+                    "platform": "linkedin",
+                    "href": "https://www.linkedin.com"
+                  },
+                  {
+                    "platform": "youtube",
+                    "href": "https://www.youtube.com"
+                  }
+                ]
+              },
+              {
+                "id": "member-3",
+                "slug": "michael-brooks",
+                "name": "Michael Brooks",
+                "role": "Consular Liaison Officer",
+                "image": "/people/person-4.webp",
+                "bio": "Coordinates embassy appointments, biometrics, and submission protocols across major consulates.",
+                "experience": "8+ Years",
+                "email": "info@example.com",
+                "specialties": [
+                  "Embassy Protocol",
+                  "Biometrics",
+                  "Appointment Planning"
+                ],
+                "socials": [
+                  {
+                    "platform": "facebook",
+                    "href": "https://www.facebook.com"
+                  },
+                  {
+                    "platform": "instagram",
+                    "href": "https://www.instagram.com"
+                  },
+                  {
+                    "platform": "linkedin",
+                    "href": "https://www.linkedin.com"
+                  },
+                  {
+                    "platform": "youtube",
+                    "href": "https://www.youtube.com"
+                  }
+                ]
+              },
+              {
+                "id": "member-4",
+                "slug": "emily-johnson",
+                "name": "Emily Johnson",
+                "role": "Client Success Lead",
+                "image": "/people/person-2.webp",
+                "bio": "Ensures every applicant receives timely updates, transparent milestones, and dedicated case support.",
+                "experience": "7+ Years",
+                "email": "info@example.com",
+                "specialties": [
+                  "Client Onboarding",
+                  "Case Tracking",
+                  "Family Applications"
+                ],
+                "socials": [
+                  {
+                    "platform": "facebook",
+                    "href": "https://www.facebook.com"
+                  },
+                  {
+                    "platform": "instagram",
+                    "href": "https://www.instagram.com"
+                  },
+                  {
+                    "platform": "linkedin",
+                    "href": "https://www.linkedin.com"
+                  },
+                  {
+                    "platform": "youtube",
+                    "href": "https://www.youtube.com"
+                  }
+                ]
+              },
+              {
+                "id": "member-5",
+                "slug": "david-thompson",
+                "name": "David Thompson",
+                "role": "Academic Mobility Advisor",
+                "image": "/people/person-8.webp",
+                "bio": "Guides students through admissions-aligned visa files, financial evidence, and post-study options.",
+                "experience": "6+ Years",
+                "email": "info@example.com",
+                "specialties": [
+                  "Study Permits",
+                  "Financial Dossiers",
+                  "University Admissions"
+                ],
+                "socials": [
+                  {
+                    "platform": "facebook",
+                    "href": "https://www.facebook.com"
+                  },
+                  {
+                    "platform": "instagram",
+                    "href": "https://www.instagram.com"
+                  },
+                  {
+                    "platform": "linkedin",
+                    "href": "https://www.linkedin.com"
+                  },
+                  {
+                    "platform": "youtube",
+                    "href": "https://www.youtube.com"
+                  }
+                ]
+              },
+              {
+                "id": "member-6",
+                "slug": "olivia-davis",
+                "name": "Olivia Davis",
+                "role": "Business Immigration Specialist",
+                "image": "/people/person-7.webp",
+                "bio": "Advises professionals and founders on investor visas, business plans, and cross-border compliance.",
+                "experience": "10+ Years",
+                "email": "info@example.com",
+                "specialties": [
+                  "Investor Visas",
+                  "Business Plans",
+                  "Corporate Mobility"
+                ],
+                "socials": [
+                  {
+                    "platform": "facebook",
+                    "href": "https://www.facebook.com"
+                  },
+                  {
+                    "platform": "instagram",
+                    "href": "https://www.instagram.com"
+                  },
+                  {
+                    "platform": "linkedin",
+                    "href": "https://www.linkedin.com"
+                  },
+                  {
+                    "platform": "youtube",
+                    "href": "https://www.youtube.com"
+                  }
+                ]
+              },
+              {
+                "id": "member-7",
+                "slug": "robert-wilson",
+                "name": "Robert Wilson",
+                "role": "Documentation & Compliance Lead",
+                "image": "/people/person6.webp",
+                "bio": "Leads document verification, translations, and pre-submission audits for error-free filings.",
+                "experience": "8+ Years",
+                "email": "info@example.com",
+                "specialties": [
+                  "Compliance Audit",
+                  "Translations",
+                  "Sponsorship Records"
+                ],
+                "socials": [
+                  {
+                    "platform": "facebook",
+                    "href": "https://www.facebook.com"
+                  },
+                  {
+                    "platform": "instagram",
+                    "href": "https://www.instagram.com"
+                  },
+                  {
+                    "platform": "linkedin",
+                    "href": "https://www.linkedin.com"
+                  },
+                  {
+                    "platform": "youtube",
+                    "href": "https://www.youtube.com"
+                  }
+                ]
+              },
+              {
+                "id": "member-8",
+                "slug": "jessica-brown",
+                "name": "Jessica Brown",
+                "role": "Relocation & Settlement Counsel",
+                "image": "/people/person-3.webp",
+                "bio": "Supports post-approval landing plans, housing readiness, and employer relocation transitions.",
+                "experience": "7+ Years",
+                "email": "info@example.com",
+                "specialties": [
+                  "Landing Prep",
+                  "Employer Moves",
+                  "Relocation"
+                ],
+                "socials": [
+                  {
+                    "platform": "facebook",
+                    "href": "https://www.facebook.com"
+                  },
+                  {
+                    "platform": "instagram",
+                    "href": "https://www.instagram.com"
+                  },
+                  {
+                    "platform": "linkedin",
+                    "href": "https://www.linkedin.com"
+                  },
+                  {
+                    "platform": "youtube",
+                    "href": "https://www.youtube.com"
+                  }
+                ]
+              }
+            ],
+            "teamDetails": [
+              {
+                "slug": "james-carter",
+                "breadcrumbLabel": "James Carter",
+                "phone": "+1 (000) 000-0000",
+                "phoneHref": "tel:+10000000000",
+                "office": "New York Head Office",
+                "hours": "Mon to Fri, 9 am to 5 pm ET",
+                "metrics": [
+                  {
+                    "value": "12 yrs",
+                    "label": "Experience"
+                  },
+                  {
+                    "value": "4,500+",
+                    "label": "Cases handled"
+                  },
+                  {
+                    "value": "99%",
+                    "label": "Filing accuracy"
+                  },
+                  {
+                    "value": "40+",
+                    "label": "Countries"
+                  }
+                ],
+                "about": "James leads the legal team and has spent twelve years helping students, families and professionals navigate complex consular procedures across more than forty countries. He believes each file should be reviewed with care, honesty and a clear understanding of the applicant's goals.",
+                "expertise": [
+                  {
+                    "label": "Student and work visas",
+                    "value": 96
+                  },
+                  {
+                    "label": "Appeals and refusals",
+                    "value": 88
+                  },
+                  {
+                    "label": "Embassy liaison",
+                    "value": 92
+                  },
+                  {
+                    "label": "Document review",
+                    "value": 98
+                  },
+                  {
+                    "label": "Interview coaching",
+                    "value": 90
+                  },
+                  {
+                    "label": "Immigration law",
+                    "value": 94
+                  }
+                ],
+                "education": [
+                  {
+                    "title": "LL.M. in Immigration Law",
+                    "institution": "New York University School of Law",
+                    "year": "2012"
+                  },
+                  {
+                    "title": "Licensed Immigration Consultant",
+                    "institution": "American Immigration Lawyers Association certification",
+                    "year": "2014"
+                  },
+                  {
+                    "title": "Head of Immigration Law, Nationsphere",
+                    "institution": "Legal practice and leadership",
+                    "year": "2018 to present"
+                  },
+                  {
+                    "title": "Advisor, Consular Liaison Program",
+                    "institution": "Consular practice",
+                    "year": "2014 to 2018"
+                  }
+                ],
+                "approach": "Their approach is centered on clear communication, careful preparation and practical guidance at every step."
+              },
+              {
+                "slug": "sarah-miller",
+                "breadcrumbLabel": "Sarah Miller",
+                "phone": "+1 (000) 000-0000",
+                "phoneHref": "tel:+10000000000",
+                "office": "Los Angeles Client Office",
+                "hours": "Mon to Fri, 9 am to 5 pm PT",
+                "metrics": [
+                  {
+                    "value": "9 yrs",
+                    "label": "Experience"
+                  },
+                  {
+                    "value": "3,200+",
+                    "label": "Cases handled"
+                  },
+                  {
+                    "value": "97%",
+                    "label": "File readiness"
+                  },
+                  {
+                    "value": "18+",
+                    "label": "Pathways"
+                  }
+                ],
+                "about": "Sarah supports applicants comparing skilled migration and work-permit options. She turns complicated program criteria into practical next steps and helps clients prepare evidence that reflects their work history accurately.",
+                "expertise": [
+                  {
+                    "label": "Express Entry",
+                    "value": 96
+                  },
+                  {
+                    "label": "UK Skilled Worker",
+                    "value": 91
+                  },
+                  {
+                    "label": "PR strategy",
+                    "value": 94
+                  },
+                  {
+                    "label": "Credential review",
+                    "value": 89
+                  },
+                  {
+                    "label": "Employment evidence",
+                    "value": 95
+                  },
+                  {
+                    "label": "Client planning",
+                    "value": 92
+                  }
+                ],
+                "education": [
+                  {
+                    "title": "Master of International Relations",
+                    "institution": "UCLA",
+                    "year": "2015"
+                  },
+                  {
+                    "title": "Immigration Consultant Certification",
+                    "institution": "Professional certification",
+                    "year": "2017"
+                  },
+                  {
+                    "title": "Senior Visa Consultant",
+                    "institution": "Nationsphere",
+                    "year": "2019 to present"
+                  }
+                ],
+                "approach": "Their approach is centered on clear communication, careful preparation and practical guidance at every step."
+              },
+              {
+                "slug": "michael-brooks",
+                "breadcrumbLabel": "Michael Brooks",
+                "phone": "+1 (000) 000-0000",
+                "phoneHref": "tel:+10000000000",
+                "office": "Washington, DC Office",
+                "hours": "Mon to Fri, 9 am to 5 pm ET",
+                "metrics": [
+                  {
+                    "value": "8 yrs",
+                    "label": "Experience"
+                  },
+                  {
+                    "value": "2,800+",
+                    "label": "Appointments planned"
+                  },
+                  {
+                    "value": "98%",
+                    "label": "Schedule accuracy"
+                  },
+                  {
+                    "value": "22",
+                    "label": "Consular hubs"
+                  }
+                ],
+                "about": "Michael coordinates visa application centre appointments, biometrics and embassy protocol checks. He helps applicants understand where to go, what to bring and how to prepare for each appointment milestone.",
+                "expertise": [
+                  {
+                    "label": "Embassy protocol",
+                    "value": 96
+                  },
+                  {
+                    "label": "Biometrics",
+                    "value": 94
+                  },
+                  {
+                    "label": "Appointment planning",
+                    "value": 98
+                  },
+                  {
+                    "label": "Case coordination",
+                    "value": 91
+                  },
+                  {
+                    "label": "Document checklists",
+                    "value": 93
+                  },
+                  {
+                    "label": "Client support",
+                    "value": 90
+                  }
+                ],
+                "education": [
+                  {
+                    "title": "B.A. in International Studies",
+                    "institution": "George Washington University",
+                    "year": "2016"
+                  },
+                  {
+                    "title": "Consular Operations Certificate",
+                    "institution": "Professional training",
+                    "year": "2018"
+                  },
+                  {
+                    "title": "Consular Liaison Officer",
+                    "institution": "Nationsphere",
+                    "year": "2020 to present"
+                  }
+                ],
+                "approach": "Their approach is centered on clear communication, careful preparation and practical guidance at every step."
+              },
+              {
+                "slug": "emily-johnson",
+                "breadcrumbLabel": "Emily Johnson",
+                "phone": "+1 (000) 000-0000",
+                "phoneHref": "tel:+10000000000",
+                "office": "Chicago Client Office",
+                "hours": "Mon to Fri, 9 am to 5 pm CT",
+                "metrics": [
+                  {
+                    "value": "7 yrs",
+                    "label": "Experience"
+                  },
+                  {
+                    "value": "2,400+",
+                    "label": "Clients supported"
+                  },
+                  {
+                    "value": "98%",
+                    "label": "On-time check-ins"
+                  },
+                  {
+                    "value": "12+",
+                    "label": "Visa categories"
+                  }
+                ],
+                "about": "Emily makes sure each applicant knows what has been completed and what comes next. She oversees onboarding, milestone check-ins and status updates, with a special focus on keeping family applications organized.",
+                "expertise": [
+                  {
+                    "label": "Client onboarding",
+                    "value": 98
+                  },
+                  {
+                    "label": "Case tracking",
+                    "value": 96
+                  },
+                  {
+                    "label": "Family applications",
+                    "value": 92
+                  },
+                  {
+                    "label": "Milestone planning",
+                    "value": 94
+                  },
+                  {
+                    "label": "Client communication",
+                    "value": 99
+                  },
+                  {
+                    "label": "Issue resolution",
+                    "value": 90
+                  }
+                ],
+                "education": [
+                  {
+                    "title": "B.S. in Communications",
+                    "institution": "Northwestern University",
+                    "year": "2017"
+                  },
+                  {
+                    "title": "Client Success Management Certificate",
+                    "institution": "Professional training",
+                    "year": "2019"
+                  },
+                  {
+                    "title": "Client Success Lead",
+                    "institution": "Nationsphere",
+                    "year": "2021 to present"
+                  }
+                ],
+                "approach": "Their approach is centered on clear communication, careful preparation and practical guidance at every step."
+              },
+              {
+                "slug": "david-thompson",
+                "breadcrumbLabel": "David Thompson",
+                "phone": "+1 (000) 000-0000",
+                "phoneHref": "tel:+10000000000",
+                "office": "Boston Client Office",
+                "hours": "Mon to Fri, 9 am to 5 pm ET",
+                "metrics": [
+                  {
+                    "value": "6 yrs",
+                    "label": "Experience"
+                  },
+                  {
+                    "value": "1,900+",
+                    "label": "Study cases"
+                  },
+                  {
+                    "value": "97%",
+                    "label": "File readiness"
+                  },
+                  {
+                    "value": "30+",
+                    "label": "Institutions"
+                  }
+                ],
+                "about": "David helps students align university admissions with their study-permit application. He reviews academic plans, financial records and post-study options so applicants can prepare a coherent, well-supported file.",
+                "expertise": [
+                  {
+                    "label": "Study permits",
+                    "value": 97
+                  },
+                  {
+                    "label": "Financial dossiers",
+                    "value": 93
+                  },
+                  {
+                    "label": "University admissions",
+                    "value": 95
+                  },
+                  {
+                    "label": "PGWP guidance",
+                    "value": 89
+                  },
+                  {
+                    "label": "Study plans",
+                    "value": 94
+                  },
+                  {
+                    "label": "Document review",
+                    "value": 91
+                  }
+                ],
+                "education": [
+                  {
+                    "title": "M.Ed. in Higher Education",
+                    "institution": "Boston University",
+                    "year": "2018"
+                  },
+                  {
+                    "title": "International Student Advisor Certificate",
+                    "institution": "Professional certification",
+                    "year": "2019"
+                  },
+                  {
+                    "title": "Academic Mobility Advisor",
+                    "institution": "Nationsphere",
+                    "year": "2020 to present"
+                  }
+                ],
+                "approach": "Their approach is centered on clear communication, careful preparation and practical guidance at every step."
+              },
+              {
+                "slug": "olivia-davis",
+                "breadcrumbLabel": "Olivia Davis",
+                "phone": "+1 (000) 000-0000",
+                "phoneHref": "tel:+10000000000",
+                "office": "Houston Client Office",
+                "hours": "Mon to Fri, 9 am to 5 pm CT",
+                "metrics": [
+                  {
+                    "value": "10 yrs",
+                    "label": "Experience"
+                  },
+                  {
+                    "value": "2,600+",
+                    "label": "EU files reviewed"
+                  },
+                  {
+                    "value": "98%",
+                    "label": "Document accuracy"
+                  },
+                  {
+                    "value": "27",
+                    "label": "Countries covered"
+                  }
+                ],
+                "about": "Olivia advises on European mobility, EU Blue Card applications and multi-country Schengen plans. She helps clients understand the rules for each destination and keep their travel and employment evidence consistent.",
+                "expertise": [
+                  {
+                    "label": "EU Blue Card",
+                    "value": 96
+                  },
+                  {
+                    "label": "ICT permits",
+                    "value": 92
+                  },
+                  {
+                    "label": "Schengen planning",
+                    "value": 98
+                  },
+                  {
+                    "label": "EU mobility",
+                    "value": 94
+                  },
+                  {
+                    "label": "Employer transfers",
+                    "value": 90
+                  },
+                  {
+                    "label": "Travel documentation",
+                    "value": 95
+                  }
+                ],
+                "education": [
+                  {
+                    "title": "M.B.A. in International Business",
+                    "institution": "Rice University",
+                    "year": "2014"
+                  },
+                  {
+                    "title": "Business Immigration Certificate",
+                    "institution": "Professional certification",
+                    "year": "2016"
+                  },
+                  {
+                    "title": "Business Immigration Specialist",
+                    "institution": "Nationsphere",
+                    "year": "2019 to present"
+                  }
+                ],
+                "approach": "Their approach is centered on clear communication, careful preparation and practical guidance at every step."
+              },
+              {
+                "slug": "robert-wilson",
+                "breadcrumbLabel": "Robert Wilson",
+                "phone": "+1 (000) 000-0000",
+                "phoneHref": "tel:+10000000000",
+                "office": "Miami Client Office",
+                "hours": "Mon to Fri, 9 am to 5 pm ET",
+                "metrics": [
+                  {
+                    "value": "8 yrs",
+                    "label": "Experience"
+                  },
+                  {
+                    "value": "5,100+",
+                    "label": "Documents checked"
+                  },
+                  {
+                    "value": "99%",
+                    "label": "Audit accuracy"
+                  },
+                  {
+                    "value": "16+",
+                    "label": "Document types"
+                  }
+                ],
+                "about": "Robert leads document verification, reviewing apostilles, sworn translations, tax records and sponsorship letters before submission. His methodical checks help teams spot missing details and inconsistent records early.",
+                "expertise": [
+                  {
+                    "label": "Compliance audit",
+                    "value": 99
+                  },
+                  {
+                    "label": "Translations",
+                    "value": 96
+                  },
+                  {
+                    "label": "Sponsorship records",
+                    "value": 94
+                  },
+                  {
+                    "label": "Document verification",
+                    "value": 98
+                  },
+                  {
+                    "label": "File consistency",
+                    "value": 97
+                  },
+                  {
+                    "label": "Quality control",
+                    "value": 95
+                  }
+                ],
+                "education": [
+                  {
+                    "title": "B.S. in Accounting",
+                    "institution": "University of Miami",
+                    "year": "2016"
+                  },
+                  {
+                    "title": "Forensic Document Review Certificate",
+                    "institution": "Professional training",
+                    "year": "2018"
+                  },
+                  {
+                    "title": "Document Verification Lead",
+                    "institution": "Nationsphere",
+                    "year": "2020 to present"
+                  }
+                ],
+                "approach": "Their approach is centered on clear communication, careful preparation and practical guidance at every step."
+              },
+              {
+                "slug": "jessica-brown",
+                "breadcrumbLabel": "Jessica Brown",
+                "phone": "+1 (000) 000-0000",
+                "phoneHref": "tel:+10000000000",
+                "office": "Seattle Client Office",
+                "hours": "Mon to Fri, 9 am to 5 pm PT",
+                "metrics": [
+                  {
+                    "value": "7 yrs",
+                    "label": "Experience"
+                  },
+                  {
+                    "value": "1,700+",
+                    "label": "Arrivals supported"
+                  },
+                  {
+                    "value": "96%",
+                    "label": "Readiness rating"
+                  },
+                  {
+                    "value": "14",
+                    "label": "Destinations"
+                  }
+                ],
+                "about": "Jessica supports clients after approval with landing plans, housing readiness and employer relocation transitions. She helps applicants prepare practical arrival checklists and understand the first steps in their new destination.",
+                "expertise": [
+                  {
+                    "label": "Landing preparation",
+                    "value": 97
+                  },
+                  {
+                    "label": "Employer relocation",
+                    "value": 93
+                  },
+                  {
+                    "label": "Housing readiness",
+                    "value": 91
+                  },
+                  {
+                    "label": "Arrival planning",
+                    "value": 96
+                  },
+                  {
+                    "label": "Family settlement",
+                    "value": 94
+                  },
+                  {
+                    "label": "Client coordination",
+                    "value": 92
+                  }
+                ],
+                "education": [
+                  {
+                    "title": "M.A. in International Development",
+                    "institution": "University of Washington",
+                    "year": "2017"
+                  },
+                  {
+                    "title": "Global Mobility Specialist Certificate",
+                    "institution": "Professional certification",
+                    "year": "2019"
+                  },
+                  {
+                    "title": "Relocation & Settlement Counsel",
+                    "institution": "Nationsphere",
+                    "year": "2021 to present"
+                  }
+                ],
+                "approach": "Their approach is centered on clear communication, careful preparation and practical guidance at every step."
+              }
+            ],
+            "breadcrumb": {
+              "title": "Team",
+              "homeLabel": "Home",
+              "homeHref": "/",
+              "current": "Team",
+              "image": "/img5.webp",
+              "imageAlt": "Nationsphere immigration team"
+            },
+            "titlePrefix": "The people who",
+            "highlightedTitle": "handle your file",
+            "description": "Every applicant gets a named advisor, not a ticket number.",
+            "detailsLabel": "Team Details",
+            "detailLabels": {
+              "breadcrumbTitle": "Meet your advisor",
+              "eyebrow": "Nationsphere advisor",
+              "aboutPrefix": "About",
+              "expertiseTitle": "Areas of expertise",
+              "educationTitle": "Education and experience",
+              "contactPrefix": "Contact",
+              "metricsAriaLabel": "Career statistics",
+              "expertiseAriaLabel": "Areas of expertise",
+              "contactCtaHref": "/contact"
+            }
+          }
+        }
+      },
+      "Process": {
+        "variants": {
+          "NationsphereEmbassiesProcess1": {
+            "badge": "Our process",
+            "title": "How your application moves forward",
+            "titlePrefix": "How your application",
+            "highlightedTitle": "moves forward",
+            "subtitle": "You always know what is done, what is next and who is handling it.",
+            "steps": [
+              {
+                "stepNumber": 1,
+                "icon": "clipboard-check",
+                "title": "Free assessment",
+                "description": "Share your goal and profile. An advisor tells you which visa fits and whether you are eligible.",
+                "timeline": "Day 1"
+              },
+              {
+                "stepNumber": 2,
+                "icon": "file-search",
+                "title": "Document review",
+                "description": "We check every document against the consulate checklist and flag anything missing or unclear.",
+                "timeline": "Days 2 to 4"
+              },
+              {
+                "stepNumber": 3,
+                "icon": "file-check",
+                "title": "Application filing",
+                "description": "Your forms are completed, reviewed twice and submitted with the right fees and supporting papers.",
+                "timeline": "Days 5 to 7"
+              },
+              {
+                "stepNumber": 4,
+                "icon": "calendar-check",
+                "title": "Embassy appointment",
+                "description": "We book your biometrics or interview slot and send a clear plan for the day.",
+                "timeline": "Week 2"
+              },
+              {
+                "stepNumber": 5,
+                "icon": "headphones",
+                "title": "Interview preparation",
+                "description": "Practice common questions with a consular advisor so you walk in calm and ready.",
+                "timeline": "Week 2 to 3"
+              },
+              {
+                "stepNumber": 6,
+                "icon": "send",
+                "title": "Visa decision and travel",
+                "description": "Track your file live. When the visa arrives, we guide your next steps before you fly.",
+                "timeline": "Week 3 to 6"
+              }
+            ],
+            "breadcrumb": {
+              "title": "Our Process",
+              "highlightedWord": "Process",
+              "homeLabel": "Home",
+              "homeHref": "/",
+              "current": "Process",
+              "image": "/img5.webp",
+              "imageAlt": "Nationsphere visa application process"
+            }
+          }
+        }
+      },
+      "Contact": {
+        "variants": {
+          "NationsphereEmbassiesContact1": {
+            "badge": "Contact us",
+            "title": "Talk to a consular advisor",
+            "subtitle": "Share your destination and timeline. A licensed advisor will get back to you with a clear plan.",
+            "form": {
+              "fullNameLabel": "Full name",
+              "fullNamePlaceholder": "Your name",
+              "emailLabel": "Email",
+              "emailPlaceholder": "info@example.com",
+              "phoneLabel": "Phone",
+              "phonePlaceholder": "+1",
+              "destinationLabel": "Destination",
+              "destinationPlaceholder": "Select country",
+              "destinations": [
+                "United States",
+                "Canada",
+                "United Kingdom",
+                "Australia",
+                "Schengen / Europe",
+                "United Arab Emirates"
+              ],
+              "messageLabel": "How can we help?",
+              "messagePlaceholder": "Tell us about your plans",
+              "submitLabel": "Send message",
+              "successMessage": "Thank you! Our consular advisor will reach out within one business day.",
+              "agreeLabel": "I agree to the",
+              "termsLabel": "Terms of Service",
+              "termsHref": "/terms",
+              "privacyLabel": "Privacy Policy",
+              "privacyHref": "/privacy",
+              "agreeSuffix": "and consent to be contacted about this enquiry."
+            },
+            "officeCard": {
+              "title": "Offices across the United States",
+              "bgImage": "/img3.webp",
+              "bgImageAlt": "Global immigration offices background",
+              "items": [
+                {
+                  "icon": "map-pin",
+                  "title": "New York ? Los Angeles ? Chicago ? Houston",
+                  "subtitle": "120 Madison Avenue, New York, NY 10016"
+                },
+                {
+                  "icon": "phone",
+                  "title": "+1 (000) 000-0000",
+                  "subtitle": "Mon to Fri, 9 am to 5 pm ET",
+                  "href": "tel:+12125550148"
+                },
+                {
+                  "icon": "mail",
+                  "title": "info@example.com",
+                  "subtitle": "We reply within one business day",
+                  "href": "mailto:info@example.com"
+                }
+              ]
+            },
+            "map": {
+              "title": "United States Office & Service Coverage",
+              "embedUrl": "https://www.google.com/maps?q=Washington,+DC,+USA&z=4&output=embed"
+            },
+            "breadcrumb": {
+              "title": "Contact Us",
+              "highlightedWord": "Us",
+              "homeLabel": "Home",
+              "homeHref": "/",
+              "current": "Contact",
+              "image": "/img5.webp",
+              "imageAlt": "Contact our immigration consultancy"
+            }
+          }
+        }
+      },
+      "Faq": {
+        "variants": {
+          "NationsphereEmbassiesFaq1": {
+            "badge": "FAQ",
+            "title": "Answers before you reach the counter",
+            "subtitle": "Clear guidance on timelines, documents, tracking, and consular interviews.",
+            "quickActions": [
+              {
+                "icon": "headphones",
+                "label": "Still unsure?",
+                "value": "Call +1 (000) 000-0000",
+                "href": "tel:+10000000000"
+              },
+              {
+                "icon": "message-circle",
+                "label": "Live advisor chat",
+                "value": "Mon-Fri, 9 am-5 pm ET",
+                "href": "/contact"
+              },
+              {
+                "icon": "mail",
+                "label": "Email document desk",
+                "value": "info@example.com",
+                "href": "mailto:info@example.com"
+              },
+              {
+                "icon": "calendar",
+                "label": "Book consultation",
+                "value": "Free 15-min eligibility call",
+                "href": "/contact"
+              }
+            ],
+            "items": [
+              {
+                "question": "How long does a visa take to process?",
+                "answer": "Most applications are decided within two to six weeks, depending on the embassy and visa type. We show an estimate for your destination before you pay."
+              },
+              {
+                "question": "Which documents do I need to start?",
+                "answer": "Start with a valid passport scan, CV or academic transcripts, and your travel or relocation goal. After your free assessment, we generate a tailored consulate checklist."
+              },
+              {
+                "question": "Can I track my application online?",
+                "answer": "Yes. Every file gets live milestone updates from document review and submission through biometrics, interview prep, and passport dispatch."
+              },
+              {
+                "question": "Do you guarantee visa approval?",
+                "answer": "No ethical consultancy can guarantee a sovereign consular decision. We do guarantee thorough eligibility screening, accurate filings, and structured interview coaching."
+              },
+              {
+                "question": "What if my application is refused?",
+                "answer": "We review the refusal notes with a senior advisor, identify evidentiary gaps, and advise whether re-filing, administrative review, or an alternate pathway makes sense."
+              },
+              {
+                "question": "Can I book an embassy appointment through you?",
+                "answer": "Yes. We monitor slot releases, coordinate your biometrics or consular interview timing, and provide a day-of preparation brief."
+              }
+            ],
+            "breadcrumb": {
+              "title": "Frequently Asked Questions",
+              "highlightedWord": "Questions",
+              "homeLabel": "Home",
+              "homeHref": "/",
+              "current": "FAQ",
+              "image": "/img5.webp",
+              "imageAlt": "Immigration FAQ and consular guidance"
+            }
+          }
+        }
+      },
+      "Assessment": {
+        "variants": {
+          "NationsphereEmbassiesAssessment1": {
+            "badge": "Visa assessment",
+            "title": "See your eligibility in five minutes",
+            "subtitle": "Answer four quick steps to calculate your live eligibility score, profile strength, financial proof, and document readiness.",
+            "steps": [
+              {
+                "id": "destination",
+                "label": "Destination"
+              },
+              {
+                "id": "profile",
+                "label": "Profile"
+              },
+              {
+                "id": "documents",
+                "label": "Documents"
+              },
+              {
+                "id": "result",
+                "label": "Result"
+              }
+            ],
+            "initialValues": {
+              "country": "usa",
+              "visaType": "skilled",
+              "timeline": "3-6m",
+              "purpose": "",
+              "nationality": "",
+              "age": "",
+              "education": "masters",
+              "experience": "5+",
+              "funds": ""
+            },
+            "destinationStep": {
+              "heading": "Where are you planning to go?",
+              "countryLabel": "Destination country",
+              "countryPlaceholder": "Select destination",
+              "countries": [
+                {
+                  "value": "usa",
+                  "label": "United States",
+                  "baseScore": 84
+                },
+                {
+                  "value": "canada",
+                  "label": "Canada",
+                  "baseScore": 88
+                },
+                {
+                  "value": "uk",
+                  "label": "United Kingdom",
+                  "baseScore": 82
+                },
+                {
+                  "value": "australia",
+                  "label": "Australia",
+                  "baseScore": 85
+                },
+                {
+                  "value": "germany",
+                  "label": "Germany",
+                  "baseScore": 86
+                }
+              ],
+              "visaLabel": "Visa pathway",
+              "visaTypes": [
+                {
+                  "value": "skilled",
+                  "label": "Skilled Work / PR",
+                  "bonus": 8
+                },
+                {
+                  "value": "study",
+                  "label": "Student Visa",
+                  "bonus": 6
+                },
+                {
+                  "value": "business",
+                  "label": "Business / Investor",
+                  "bonus": 10
+                },
+                {
+                  "value": "visit",
+                  "label": "Visitor / Consular",
+                  "bonus": 4
+                }
+              ],
+              "timelineLabel": "Target travel timeline",
+              "timelines": [
+                {
+                  "value": "1-3m",
+                  "label": "1 to 3 months",
+                  "bonus": 4
+                },
+                {
+                  "value": "3-6m",
+                  "label": "3 to 6 months",
+                  "bonus": 8
+                },
+                {
+                  "value": "6-12m",
+                  "label": "6 to 12 months",
+                  "bonus": 6
+                }
+              ],
+              "purposeLabel": "Primary goal",
+              "purposePlaceholder": "e.g., Software engineering role or Master's intake"
+            },
+            "profileStep": {
+              "heading": "Tell us about yourself",
+              "nationalityLabel": "Nationality",
+              "nationalityPlaceholder": "American",
+              "ageLabel": "Age",
+              "agePlaceholder": "29",
+              "ageMin": 16,
+              "ageMax": 80,
+              "educationLabel": "Highest education",
+              "educationOptions": [
+                {
+                  "value": "high-school",
+                  "label": "High school / Diploma",
+                  "points": 55
+                },
+                {
+                  "value": "bachelors",
+                  "label": "Bachelor's degree",
+                  "points": 78
+                },
+                {
+                  "value": "masters",
+                  "label": "Master's degree",
+                  "points": 92
+                },
+                {
+                  "value": "phd",
+                  "label": "Doctorate / PhD",
+                  "points": 96
+                }
+              ],
+              "experienceLabel": "Years of experience",
+              "experienceOptions": [
+                {
+                  "value": "0-1",
+                  "label": "0–1 years",
+                  "points": 55
+                },
+                {
+                  "value": "2-4",
+                  "label": "2–4 years",
+                  "points": 76
+                },
+                {
+                  "value": "5+",
+                  "label": "5+ years",
+                  "points": 92
+                }
+              ],
+              "fundsLabel": "Available funds",
+              "fundsPlaceholder": "Select range",
+              "fundsOptions": [
+                {
+                  "value": "under-15k",
+                  "label": "Under $15,000",
+                  "points": 45
+                },
+                {
+                  "value": "15k-30k",
+                  "label": "$15,000 – $30,000",
+                  "points": 72
+                },
+                {
+                  "value": "30k-60k",
+                  "label": "$30,000 – $60,000",
+                  "points": 88
+                },
+                {
+                  "value": "60k+",
+                  "label": "$60,000+",
+                  "points": 96
+                }
+              ]
+            },
+            "documentsStep": {
+              "heading": "Check your document readiness",
+              "checklist": [
+                {
+                  "id": "passport",
+                  "title": "Valid passport (12+ months validity)",
+                  "description": "Clean bio-data page and prior travel stamps if applicable.",
+                  "weight": 25
+                },
+                {
+                  "id": "financials",
+                  "title": "Bank statements & tax returns (6 months)",
+                  "description": "Verifiable liquid funds matching consulate thresholds.",
+                  "weight": 30
+                },
+                {
+                  "id": "credentials",
+                  "title": "Degree certificates & employment letters",
+                  "description": "Transcripts, ECA/credential evaluation, or offer letter.",
+                  "weight": 25
+                },
+                {
+                  "id": "language",
+                  "title": "Language test / police clearance",
+                  "description": "IELTS/TOEFL/PTE score or PCC readiness.",
+                  "weight": 20
+                }
+              ]
+            },
+            "scoringRules": {
+              "defaultCountryLabel": "Selected destination",
+              "defaultVisaLabel": "Visa pathway",
+              "defaultEducationPoints": 50,
+              "defaultExperiencePoints": 50,
+              "defaultFundsPoints": 25,
+              "defaultChecklistWeight": 25,
+              "fallbackChecklistTotalWeight": 100,
+              "ageMissingScore": 60,
+              "agePrimeMin": 22,
+              "agePrimeMax": 42,
+              "agePrimeScore": 94,
+              "ageStandardMin": 18,
+              "ageStandardMax": 55,
+              "ageStandardScore": 76,
+              "ageFallbackScore": 50,
+              "nationalityMinLength": 2,
+              "nationalityBonus": 6,
+              "purposeMinLength": 4,
+              "purposeBonus": 4,
+              "profileWeights": {
+                "education": 0.36,
+                "experience": 0.32,
+                "age": 0.2,
+                "countryBaseline": 60,
+                "countryFactor": 0.45
+              },
+              "financialWeights": {
+                "funds": 0.78,
+                "visaBonusFactor": 1.4,
+                "timelineBonusFactor": 1.2
+              },
+              "overallWeights": {
+                "profile": 0.4,
+                "financial": 0.35,
+                "documents": 0.25,
+                "minStepForBoost": 1,
+                "fundsStepBoost": 4,
+                "minScore": 10,
+                "maxScore": 100
+              },
+              "eligibleThreshold": 75,
+              "borderlineThreshold": 55
+            },
+            "scorePanel": {
+              "title": "Eligibility score so far",
+              "unit": "%",
+              "gauge": {
+                "viewBox": "0 0 220 124",
+                "trackPath": "M 26 112 A 84 84 0 0 1 194 112",
+                "radius": 84,
+                "strokeWidth": 16
+              },
+              "metrics": {
+                "profileLabel": "Profile strength",
+                "financialLabel": "Financial proof",
+                "documentsLabel": "Documents ready"
+              },
+              "thresholds": {
+                "eligible": "Likely eligible",
+                "borderline": "Needs review",
+                "low": "Low match"
+              }
+            },
+            "resultStep": {
+              "titleSeparator": "—",
+              "summaryTemplate": "Based on your profile strength ({profile}%), financial proof ({financial}%), and document readiness ({documents}%), our consular desk can prepare a filing roadmap.",
+              "ctaLabel": "Submit assessment",
+              "ctaHref": "/thank-you",
+              "restartLabel": "Start over"
+            },
+            "navigation": {
+              "backLabel": "Back",
+              "continueLabel": "Continue"
+            },
+            "breadcrumb": {
+              "title": "Visa Assessment",
+              "highlightedWord": "Assessment",
+              "homeLabel": "Home",
+              "homeHref": "/",
+              "current": "Visa Assessment",
+              "image": "/img5.webp",
+              "imageAlt": "Interactive visa eligibility assessment"
+            }
+          }
+        }
+      },
+      "Enquiry": {
+        "variants": {
+          "NationsphereEmbassiesEnquiry1": {
+            "badge": "Enquiry",
+            "title": "Send us your enquiry",
+            "subtitle": "Share a few details and an advisor will follow up. It takes about two minutes.",
+            "form": {
+              "fullNameLabel": "Full name",
+              "fullNamePlaceholder": "Your name",
+              "emailLabel": "Email address",
+              "emailPlaceholder": "name@email.com",
+              "phoneLabel": "Phone number",
+              "phonePlaceholder": "+1",
+              "nationalityLabel": "Nationality",
+              "nationalityPlaceholder": "American",
+              "countryLabel": "Country applying to",
+              "countryPlaceholder": "Select country",
+              "countries": [
+                "Canada",
+                "United States",
+                "United Kingdom",
+                "Australia",
+                "Germany"
+              ],
+              "travelDateLabel": "Intended travel date",
+              "travelDatePlaceholder": "Month and year",
+              "messageLabel": "Your message",
+              "messagePlaceholder": "Tell us a little about your plans and any questions you have",
+              "contactMethodLabel": "Preferred contact method",
+              "contactMethods": [
+                {
+                  "value": "phone",
+                  "label": "Phone call"
+                },
+                {
+                  "value": "email",
+                  "label": "Email"
+                },
+                {
+                  "value": "whatsapp",
+                  "label": "WhatsApp"
+                }
+              ],
+              "agreeLabel": "I agree to the",
+              "submitLabel": "Submit enquiry",
+              "termsLabel": "Terms of Service",
+              "termsHref": "/terms",
+              "privacyLabel": "Privacy Policy",
+              "privacyHref": "/privacy",
+              "agreeSuffix": "and consent to be contacted about this enquiry."
+            },
+            "preferToTalk": {
+              "title": "Prefer to talk?",
+              "subtitle": "Our advisors are available Monday to Saturday.",
+              "items": [
+                {
+                  "icon": "phone",
+                  "title": "+1 (000) 000-0000",
+                  "subtitle": "9 am to 5 pm ET",
+                  "href": "tel:+12125550148"
+                },
+                {
+                  "icon": "mail",
+                  "title": "info@example.com",
+                  "subtitle": "Reply within 24 hours",
+                  "href": "mailto:info@example.com"
+                },
+                {
+                  "icon": "map-pin",
+                  "title": "120 Madison Avenue",
+                  "subtitle": "New York, NY 10016",
+                  "href": "/contact"
+                }
+              ]
+            },
+            "whatHappensNext": {
+              "title": "What happens next",
+              "steps": [
+                {
+                  "step": "1",
+                  "title": "We read your enquiry",
+                  "description": "An advisor reviews it the same day."
+                },
+                {
+                  "step": "2",
+                  "title": "We get in touch",
+                  "description": "By phone or email, within 24 hours."
+                },
+                {
+                  "step": "3",
+                  "title": "You receive a clear plan",
+                  "description": "Documents, fees and timeline in one note."
+                }
+              ]
+            },
+            "breadcrumb": {
+              "title": "Send an Enquiry",
+              "highlightedWord": "Enquiry",
+              "homeLabel": "Home",
+              "homeHref": "/",
+              "current": "Enquiry",
+              "image": "/img5.webp",
+              "imageAlt": "Submit an immigration enquiry"
+            }
+          }
+        }
+      },
+      "Legal": {
+        "variants": {
+          "NationsphereEmbassiesLegal1": {
+            "terms": {
+              "badge": "Legal",
+              "title": "Terms of Service",
+              "lastUpdated": "December 18, 2026",
+              "intro": "These Terms of Service govern your access to and use of Nationsphere's website and immigration consultancy services. By using our site or engaging our services, you agree to these terms.",
+              "sections": [
+                {
+                  "heading": "1. Services",
+                  "body": "Nationsphere provides immigration and visa consultancy, document guidance, application support, and related advisory services. We do not guarantee visa approval, as final decisions rest solely with the relevant government authorities and embassies."
+                },
+                {
+                  "heading": "2. Client Responsibilities",
+                  "body": "You agree to provide accurate, complete, and truthful information and documents. You are responsible for reviewing all application materials before submission and for meeting deadlines communicated by our team or by authorities."
+                },
+                {
+                  "heading": "3. Fees and Payments",
+                  "body": "Service fees are communicated before engagement and are payable as agreed. Government, embassy, translation, courier, and third-party fees are separate unless explicitly stated. Fees for services already rendered are non-refundable except where required by law."
+                },
+                {
+                  "heading": "4. No Legal Guarantee",
+                  "body": "Our advice is based on information available at the time and our professional experience. Immigration rules change frequently. We are not liable for refusals, delays, or outcomes caused by government decisions, policy changes, or inaccurate information provided by you."
+                },
+                {
+                  "heading": "5. Intellectual Property",
+                  "body": "All content on this website, including text, graphics, logos, and materials, is owned by Nationsphere or its licensors and may not be reproduced without written permission."
+                },
+                {
+                  "heading": "6. Limitation of Liability",
+                  "body": "To the maximum extent permitted by law, Nationsphere shall not be liable for indirect, incidental, or consequential damages arising from your use of our website or services. Our total liability shall not exceed the fees you paid for the specific service giving rise to the claim."
+                },
+                {
+                  "heading": "7. Changes to These Terms",
+                  "body": "We may update these terms from time to time. Continued use of our website or services after changes are posted constitutes acceptance of the updated terms."
+                },
+                {
+                  "heading": "8. Contact",
+                  "body": "For questions about these terms, contact us at info@example.com or +1 00000 00000."
+                }
+              ],
+              "breadcrumb": {
+                "title": "Terms of Service",
+                "homeLabel": "Home",
+                "homeHref": "/",
+                "current": "Terms of Service",
+                "image": "/img5.webp",
+                "imageAlt": "Legal terms and service agreement"
+              }
+            },
+            "privacy": {
+              "badge": "Legal",
+              "title": "Privacy Policy",
+              "lastUpdated": "December 18, 2026",
+              "intro": "Nationsphere respects your privacy and is committed to protecting your personal information. This policy explains how we collect, use, and safeguard your data when you use our website and services.",
+              "sections": [
+                {
+                  "heading": "1. Information We Collect",
+                  "body": "We collect information you provide directly, such as your name, email, phone number, nationality, passport details, education and employment history, and documents needed for visa applications. We also collect usage data like IP address, browser type, and pages visited."
+                },
+                {
+                  "heading": "2. How We Use Your Information",
+                  "body": "We use your information to assess eligibility, prepare and submit applications, communicate updates, respond to enquiries, improve our services, and comply with legal obligations. We do not sell your personal data."
+                },
+                {
+                  "heading": "3. Sharing of Information",
+                  "body": "We may share your information with embassies, consulates, government authorities, credential evaluators, and trusted service partners only as required to deliver the services you requested or as required by law."
+                },
+                {
+                  "heading": "4. Data Security",
+                  "body": "We implement reasonable technical and organizational measures to protect your data against unauthorized access, loss, or misuse. No method of transmission over the internet is completely secure, and we cannot guarantee absolute security."
+                },
+                {
+                  "heading": "5. Data Retention",
+                  "body": "We retain personal information for as long as necessary to provide services, meet legal and contractual obligations, resolve disputes, and enforce our agreements."
+                },
+                {
+                  "heading": "6. Your Rights",
+                  "body": "Depending on your location, you may have the right to access, correct, delete, or restrict the processing of your personal data. To make a request, contact us using the details below."
+                },
+                {
+                  "heading": "7. Third-Party Links",
+                  "body": "Our website may contain links to third-party sites. We are not responsible for the privacy practices or content of those websites."
+                },
+                {
+                  "heading": "8. Contact",
+                  "body": "For privacy-related questions or requests, contact us at info@example.com."
+                }
+              ],
+              "breadcrumb": {
+                "title": "Privacy Policy",
+                "homeLabel": "Home",
+                "homeHref": "/",
+                "current": "Privacy Policy",
+                "image": "/img5.webp",
+                "imageAlt": "Privacy and data protection"
+              }
+            },
+            "disclaimer": {
+              "badge": "Legal",
+              "title": "Disclaimer",
+              "lastUpdated": "December 18, 2026",
+              "intro": "The information provided by Nationsphere on this website is for general informational purposes only. Please read this disclaimer carefully before using our site or services.",
+              "sections": [
+                {
+                  "heading": "1. No Immigration Guarantee",
+                  "body": "Nationsphere is a private immigration consultancy. We are not a government agency, embassy, or law firm unless explicitly stated. Visa approvals, refusals, processing times, and outcomes are determined solely by the relevant authorities."
+                },
+                {
+                  "heading": "2. Information Accuracy",
+                  "body": "We strive to keep information accurate and up to date, but immigration laws, policies, and fees change frequently and without notice. Content on this website may not reflect the most current legal developments and should not be relied upon as the sole basis for decisions."
+                },
+                {
+                  "heading": "3. No Legal Advice",
+                  "body": "Nothing on this website constitutes legal advice. For legal advice specific to your situation, consult a qualified immigration lawyer or authorized representative in your jurisdiction."
+                },
+                {
+                  "heading": "4. External Links",
+                  "body": "Links to external websites are provided for convenience. Nationsphere does not endorse and is not responsible for the content, accuracy, or practices of third-party sites."
+                },
+                {
+                  "heading": "5. Testimonials and Results",
+                  "body": "Client testimonials and success stories reflect individual experiences and do not guarantee similar results. Every case is unique and outcomes depend on individual circumstances and authority decisions."
+                },
+                {
+                  "heading": "6. Limitation of Liability",
+                  "body": "Nationsphere will not be liable for any loss or damage arising from reliance on information on this website or from delays, refusals, or decisions made by government authorities."
+                },
+                {
+                  "heading": "7. Contact",
+                  "body": "If you have questions about this disclaimer, contact us at info@example.com."
+                }
+              ],
+              "breadcrumb": {
+                "title": "Disclaimer",
+                "homeLabel": "Home",
+                "homeHref": "/",
+                "current": "Disclaimer",
+                "image": "/img5.webp",
+                "imageAlt": "Website disclaimer information"
+              }
+            },
+            "cookies": {
+              "badge": "Legal",
+              "title": "Cookie Policy",
+              "lastUpdated": "December 18, 2026",
+              "intro": "This Cookie Policy explains how Nationsphere uses cookies and similar technologies when you visit our website.",
+              "sections": [
+                {
+                  "heading": "1. What Are Cookies",
+                  "body": "Cookies are small text files stored on your device when you visit a website. They help the site remember your preferences and understand how you use it."
+                },
+                {
+                  "heading": "2. Cookies We Use",
+                  "body": "We use essential cookies required for the website to function, analytics cookies to understand how visitors use our site, and preference cookies to remember your settings. We may also use marketing cookies where applicable with your consent."
+                },
+                {
+                  "heading": "3. How We Use Cookies",
+                  "body": "Cookies help us keep the site secure, remember your preferences, measure performance, and improve content and user experience."
+                },
+                {
+                  "heading": "4. Third-Party Cookies",
+                  "body": "Some cookies may be set by third-party services we use, such as analytics or embedded content providers. These third parties have their own privacy and cookie policies."
+                },
+                {
+                  "heading": "5. Managing Cookies",
+                  "body": "You can control or delete cookies through your browser settings. Disabling certain cookies may affect the functionality and experience of the website."
+                },
+                {
+                  "heading": "6. Updates to This Policy",
+                  "body": "We may update this Cookie Policy from time to time. Any changes will be posted on this page with an updated revision date."
+                },
+                {
+                  "heading": "7. Contact",
+                  "body": "For questions about our use of cookies, contact us at info@example.com."
+                }
+              ],
+              "breadcrumb": {
+                "title": "Cookie Policy",
+                "homeLabel": "Home",
+                "homeHref": "/",
+                "current": "Cookie Policy",
+                "image": "/img5.webp",
+                "imageAlt": "Cookie policy and preferences"
+              }
+            }
+          }
+        }
+      },
+      "ThankYou": {
+        "variants": {
+          "NationsphereEmbassiesThankYou1": {
+            "badge": "Submission received",
+            "title": "Thank you for reaching out",
+            "description": "Your request has been received. One of our visa advisors will review your details and get back to you within 24 business hours with the next steps.",
+            "primaryAction": {
+              "label": "Back to home",
+              "href": "/"
+            },
+            "secondaryAction": {
+              "label": "Contact us",
+              "href": "/contact"
+            },
+            "phoneLabel": "Need urgent help? Call",
+            "phone": {
+              "label": "+1 (000) 000-0000",
+              "href": "tel:+10000000000"
+            }
+          }
+        }
+      }
+    }
+  }
+}
