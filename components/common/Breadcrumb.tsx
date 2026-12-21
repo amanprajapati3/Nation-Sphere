@@ -70,9 +70,7 @@ export default function BreadcrumbBanner({
         >
           <div className="w-full max-w-3xl">
             <div className="flex items-center gap-4">
-              <div className="hidden h-16 w-16 shrink-0 items-center justify-center rounded-xl border border-[#D5DFEC] bg-white/70 text-[#163B70] shadow-sm sm:flex">
-                <Landmark className="h-8 w-8" strokeWidth={1.4} />
-              </div>
+
 
               <div className="min-w-0">
                 <div className="mb-2 h-1 w-12 bg-[#ee6e05]" />

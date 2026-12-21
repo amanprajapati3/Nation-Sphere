@@ -1151,7 +1151,8 @@
               "advisorCardCtaLabel": "Book a free call",
               "advisorCardCtaHref": "/contact",
               "statsAriaLabel": "Service statistics",
-              "planCardCtaHref": "/assessment"
+              "planCardCtaHref": "/assessment",
+              "detailTitle": "Service Detail"
             }
           }
         }
@@ -1717,7 +1718,8 @@
               "keyTakeawaysTitle": "Key takeaways",
               "advisorCtaLabel": "Talk to an advisor",
               "advisorCtaHref": "/assessment",
-              "recentArticlesTitle": "Recent articles"
+              "recentArticlesTitle": "Recent articles",
+              "detailTitle": "Blog Detail"
             }
           }
         }
@@ -2731,7 +2733,8 @@
               "contactPrefix": "Contact",
               "metricsAriaLabel": "Career statistics",
               "expertiseAriaLabel": "Areas of expertise",
-              "contactCtaHref": "/contact"
+              "contactCtaHref": "/contact",
+              "detailTitle": "Team Detail"
             }
           }
         }

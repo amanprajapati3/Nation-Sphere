@@ -38,9 +38,10 @@ function BlogDetailContent({
     <>
       <BreadcrumbBanner
         current={site.blog.breadcrumb.current}
-        title={blog.title}
+        title={site.blog.detailLabels?.detailTitle || "Blog Detail"}
         details={blog.title}
-        image="/img5.webp"
+        image={site.blog.breadcrumb.image}
+        imageAlt={site.blog.breadcrumb.imageAlt}
         homeLabel={site.blog.breadcrumb.homeLabel}
         homeHref={site.blog.breadcrumb.homeHref}
       />

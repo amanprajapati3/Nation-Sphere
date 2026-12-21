@@ -128,9 +128,10 @@ function ServiceDetailContent({
     <>
       <BreadcrumbBanner
         current={site.services.breadcrumb.current}
-        title={service.title}
+        title={site.services.detailLabels?.detailTitle || "Service Detail"}
         details={service.title}
-        image="/img5.webp"
+        image={site.services.breadcrumb.image}
+        imageAlt={site.services.breadcrumb.imageAlt}
         homeLabel={site.services.breadcrumb.homeLabel}
         homeHref={site.services.breadcrumb.homeHref}
       />

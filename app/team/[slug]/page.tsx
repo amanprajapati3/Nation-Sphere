@@ -114,9 +114,10 @@ function TeamDetailContent({
     <>
       <BreadcrumbBanner
         current={site.team.breadcrumb.current}
-        title={site.team.detailLabels?.breadcrumbTitle || "Meet your advisor"}
+        title={site.team.detailLabels?.detailTitle || "Team Detail"}
         details={profile.breadcrumbLabel}
-        image="/img5.webp"
+        image={site.team.breadcrumb.image}
+        imageAlt={site.team.breadcrumb.imageAlt}
         homeLabel={site.team.breadcrumb.homeLabel}
         homeHref={site.team.breadcrumb.homeHref}
       />
