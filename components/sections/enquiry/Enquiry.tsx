@@ -63,7 +63,7 @@ export default function Enquiry({
               className="rounded-3xl border border-slate-200/80 bg-white p-6 shadow-[0_20px_54px_rgba(11,31,61,0.08)] transition-all duration-300 hover:border-[#F26A1B]/40 sm:p-8 lg:p-10"
             >
               <div>
-                <h2 className="text-3xl font-bold tracking-tight text-[#0B1F3D] sm:text-[34px]">
+                <h2 className="text-[34px] font-bold leading-[1.12] tracking-[-0.02em] text-[#0B1F3D] sm:text-[40px]">
                   {content.title}
                 </h2>
                 {content.subtitle && (

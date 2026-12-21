@@ -213,7 +213,7 @@ function ServiceDetailContent({
               <span className="text-sm font-bold uppercase tracking-[0.18em] text-[#FF8A43]">
                 {site.services.detailLabels?.eyebrow}
               </span>
-              <h2 className="mt-3 text-3xl font-bold leading-tight text-white sm:text-4xl">
+              <h2 className="mt-3 text-[34px] font-bold leading-[1.12] tracking-[-0.02em] text-white sm:text-4xl">
                 {service.title}
               </h2>
               <p className="mt-3 max-w-xl text-sm leading-6 text-white/80 sm:text-base">

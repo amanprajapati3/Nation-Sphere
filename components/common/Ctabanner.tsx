@@ -63,7 +63,7 @@ export default function CtaBanner({
               {content.badge}
             </span>
 
-            <h2 className="mt-1 text-3xl font-bold leading-[1.12] tracking-tight text-white sm:text-4xl lg:text-[48px]">
+            <h2 className="mt-1 text-[34px] font-bold leading-[1.12] tracking-[-0.02em] text-white sm:text-[40px]">
               {content.titlePrefix}{" "}
               <span className="text-[#F26A1B]">{content.highlightedTitle}</span>
             </h2>

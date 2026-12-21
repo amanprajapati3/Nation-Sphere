@@ -176,17 +176,71 @@ export default function Assessment({
 
   const canGoNext = currentStep < steps.length - 1;
   const canGoBack = currentStep > 0;
+  const [warning, setWarning] = useState("");
+
+  const isStepComplete = (step: number) => {
+    if (step === 0) {
+      return Boolean(form.country && form.visaType && form.timeline && form.purpose.trim());
+    }
+    if (step === 1) {
+      return Boolean(
+        form.nationality.trim() &&
+          form.age &&
+          form.education &&
+          form.experience &&
+          form.funds
+      );
+    }
+    if (step === 2) {
+      const checklist = content.documentsStep.checklist;
+      return checklist.every((item) => form.docs[item.id]);
+    }
+    return true;
+  };
+
+  const showWarning = (message: string) => {
+    setWarning(message);
+    window.setTimeout(() => setWarning(""), 3500);
+  };
+
+  const handleStepClick = (index: number) => {
+    if (index === currentStep) return;
+    if (!isStepComplete(currentStep)) {
+      showWarning(content.navigation.stepLockedWarning);
+      return;
+    }
+    if (index > currentStep) {
+      for (let step = currentStep; step < index; step += 1) {
+        if (!isStepComplete(step)) {
+          showWarning(content.navigation.stepLockedWarning);
+          return;
+        }
+      }
+    }
+    setWarning("");
+    setCurrentStep(index);
+  };
 
   const handleNext = () => {
-    if (canGoNext) setCurrentStep((prev) => prev + 1);
+    if (!canGoNext) return;
+    if (!isStepComplete(currentStep)) {
+      showWarning(content.navigation.incompleteWarning);
+      return;
+    }
+    setWarning("");
+    setCurrentStep((prev) => prev + 1);
   };
 
   const handleBack = () => {
-    if (canGoBack) setCurrentStep((prev) => prev - 1);
+    if (canGoBack) {
+      setWarning("");
+      setCurrentStep((prev) => prev - 1);
+    }
   };
 
   const handleReset = () => {
     setForm({ ...content.initialValues, docs: {} });
+    setWarning("");
     setCurrentStep(0);
   };
 
@@ -226,7 +280,7 @@ export default function Assessment({
               {content.badge}
             </span>
           )}
-          <h2 className="mt-1 text-3xl font-bold leading-[1.12] tracking-tight text-[#0B1F3D] sm:text-4xl lg:text-[44px]">
+          <h2 className="mt-1 text-[34px] font-bold leading-[1.12] tracking-[-0.02em] text-[#0B1F3D] sm:text-[40px]">
             {content.title}
           </h2>
         </ScrollReveal>
@@ -244,8 +298,8 @@ export default function Assessment({
                       <button
                         key={step.id}
                         type="button"
-                        onClick={() => setCurrentStep(index)}
-                        className="group relative flex flex-col items-center text-center focus:outline-none"
+                        onClick={() => handleStepClick(index)}
+                        className="group relative flex cursor-pointer flex-col items-center text-center focus:outline-none"
                       >
                         {index < steps.length - 1 && (
                           <span
@@ -599,6 +653,13 @@ export default function Assessment({
                   )}
                 </div>
               </div>
+
+              {warning && (
+                <div className="mt-5 flex items-start gap-2.5 rounded-xl border border-amber-300 bg-amber-50 px-4 py-3 text-sm font-semibold text-amber-800">
+                  <ShieldAlert className="mt-0.5 h-5 w-5 shrink-0 text-amber-600" />
+                  <span>{warning}</span>
+                </div>
+              )}
 
               <div className="mt-8 flex items-center gap-3 border-t border-slate-100 pt-6">
                 <button

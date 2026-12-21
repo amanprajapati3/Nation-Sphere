@@ -45,7 +45,7 @@ export default function Banner({
 
   return (
     <section
-      className={`relative isolate flex min-h-[600px] flex-col justify-between overflow-hidden bg-[#0B1F3D] lg:min-h-[680px] ${className}`}
+      className={`relative isolate flex min-h-[600px] flex-col justify-between overflow-hidden bg-[#0B1F3D] lg:min-h-[600px] ${className}`}
     >
       {/* Background photo */}
       <Image
@@ -129,60 +129,7 @@ export default function Banner({
         </div>
       </div>
 
-      {/* Bottom Feature Bar */}
-      {features.length > 0 && (
-        <div className="relative w-full overflow-hidden border-t border-white/10 bg-[#0B1F3D]/95 backdrop-blur-sm">
-          {/* Slimmer bottom-right slanted orange accent line */}
-          <div
-            aria-hidden="true"
-            className="pointer-events-none absolute -right-2 bottom-0 z-10 h-full w-4 -skew-x-[28deg] bg-[#F26A1B] sm:w-5 lg:w-6"
-          />
 
-          <div className="relative z-20 mx-auto max-w-7xl px-0 py-4 sm:px-6 lg:px-8 lg:py-5">
-            <div className="grid grid-cols-2 gap-y-4 pr-0 sm:pr-10 lg:grid-cols-4 lg:gap-y-0 lg:pr-14">
-              {features.map((item, idx) => {
-                const Icon = iconMap[item.iconName] ?? Globe;
-                return (
-                  <ScrollReveal
-                    key={item.title}
-                    direction="up"
-                    delay={idx * 100}
-                    className={`${
-                      idx !== 0 ? "lg:border-l lg:border-white/15 lg:pl-6" : ""
-                    } ${idx % 2 === 1 ? "border-l border-white/15 pl-4 sm:pl-6 lg:border-l" : ""}`}
-                  >
-                    <div className="group relative flex h-full cursor-pointer items-center gap-3.5 overflow-hidden px-3 py-2.5 transition-all duration-300 ease-out hover:-translate-y-1 hover:bg-white/[0.06] sm:gap-4">
-                      {/* Subtle animated bottom orange bar on hover */}
-                      <span
-                        aria-hidden="true"
-                        className="absolute bottom-0 left-0 h-[2px] w-0 bg-gradient-to-r from-[#F26A1B] to-[#ff9b5e] transition-all duration-300 ease-out group-hover:w-full"
-                      />
-
-                      {/* Icon with glow + scale pop */}
-                      <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-white/[0.04] ring-1 ring-white/10 transition-all duration-300 ease-out group-hover:scale-110 group-hover:bg-[#F26A1B] group-hover:shadow-[0_0_20px_rgba(242,106,27,0.55)] group-hover:ring-[#F26A1B] sm:h-12 sm:w-12 lg:h-16 lg:w-16">
-                        <Icon
-                          className="h-6 w-6 text-white transition-transform duration-300 group-hover:scale-105 sm:h-7 sm:w-7 lg:h-10 lg:w-10"
-                          strokeWidth={1.7}
-                        />
-                      </div>
-
-                      {/* Text shift & color accent */}
-                      <div className="leading-tight transition-transform duration-300 ease-out group-hover:translate-x-1">
-                        <p className="text-[13.5px] font-semibold text-white transition-colors duration-300 group-hover:text-[#F26A1B] sm:text-[15px] lg:text-[18px]">
-                          {item.title}
-                        </p>
-                        <p className="text-[13px] font-medium text-white/75 transition-colors duration-300 group-hover:text-white sm:text-[14px] lg:text-[16px]">
-                          {item.subtitle}
-                        </p>
-                      </div>
-                    </div>
-                  </ScrollReveal>
-                );
-              })}
-            </div>
-          </div>
-        </div>
-      )}
     </section>
   );
 }

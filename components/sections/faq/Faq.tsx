@@ -68,7 +68,7 @@ export default function Faq({
                     {content.badge}
                   </span>
                 )}
-                <h2 className="mt-1 text-3xl font-bold leading-[1.12] tracking-tight text-white sm:text-[36px]">
+                <h2 className="mt-1 text-[34px] font-bold leading-[1.12] tracking-[-0.02em] text-white sm:text-[40px]">
                   {content.title}
                 </h2>
               </div>

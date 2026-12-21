@@ -49,7 +49,7 @@ export default function MissionVision({
                 )}
               </div>
 
-              <h2 className="mt-6 text-3xl font-bold leading-[1.15] tracking-tight text-[#0B1F3D] sm:text-4xl lg:text-[42px]">
+              <h2 className="mt-6 text-[34px] font-bold leading-[1.12] tracking-[-0.02em] text-[#0B1F3D] sm:text-[40px]">
                 {mission.titlePrefix ? (
                   <>
                     {mission.titlePrefix}{" "}
@@ -146,7 +146,7 @@ export default function MissionVision({
                 )}
               </div>
 
-              <h2 className="mt-6 text-3xl font-bold leading-[1.15] tracking-tight text-[#0B1F3D] sm:text-4xl lg:text-[42px]">
+              <h2 className="mt-6 text-[34px] font-bold leading-[1.12] tracking-[-0.02em] text-[#0B1F3D] sm:text-[40px]">
                 {vision.titlePrefix ? (
                   <>
                     {vision.titlePrefix}{" "}

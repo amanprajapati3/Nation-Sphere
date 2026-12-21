@@ -66,7 +66,7 @@ export default function Contact({
               {content.badge}
             </span>
           )}
-          <h2 className="mt-1 text-3xl font-bold leading-[1.15] tracking-tight text-[#0B1F3D] sm:text-4xl lg:text-[42px]">
+          <h2 className="mt-1 text-[34px] font-bold leading-[1.12] tracking-[-0.02em] text-[#0B1F3D] sm:text-[40px]">
             {content.title}
           </h2>
         </ScrollReveal>
@@ -256,10 +256,9 @@ export default function Contact({
             </form>
           </ScrollReveal>
 
-          {/* Right: Office Info Card with Background Image + Faded Navy Gradient Overlay */}
+          {/* Right: Contact info card */}
           <ScrollReveal direction="right" delay={100} className="lg:col-span-6">
-            <div className="group relative flex h-full min-h-[380px] flex-col justify-between overflow-hidden rounded-2xl bg-[#0B1F3D] p-7 text-white shadow-[0_20px_48px_rgba(11,31,61,0.22)] transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_28px_60px_rgba(11,31,61,0.32)] sm:p-9">
-              {/* Background Image */}
+            <div className="group relative flex h-full min-h-[380px] flex-col overflow-hidden rounded-2xl bg-[#0B1F3D] p-7 text-white shadow-[0_20px_48px_rgba(11,31,61,0.22)] transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_28px_60px_rgba(11,31,61,0.32)] sm:p-9">
               <Image
                 src={officeCard.bgImage}
                 alt={officeCard.bgImageAlt}
@@ -267,36 +266,43 @@ export default function Contact({
                 sizes="(min-width: 1024px) 50vw, 100vw"
                 className="pointer-events-none object-cover transition-transform duration-700 ease-out group-hover:scale-105"
               />
-
-              {/* Faded Blue / Navy Gradient Overlay */}
               <div
                 aria-hidden="true"
-                className="pointer-events-none absolute inset-0 bg-gradient-to-br from-[#0B1F3D]/95 via-[#0B1F3D]/80 to-[#163661]/65"
+                className="pointer-events-none absolute inset-0 bg-gradient-to-br from-[#0B1F3D]/95 via-[#0B1F3D]/82 to-[#163661]/68"
               />
 
-              {/* Card Content */}
               <div className="relative z-10">
-                <h3 className="max-w-xs text-2xl font-bold leading-tight tracking-tight text-white sm:text-3xl">
+                <span className="inline-flex items-center gap-2.5 text-xs font-bold uppercase tracking-[0.2em] text-[#F26A1B]">
+                  <span className="h-[2px] w-7 bg-[#F26A1B]" />
+                  {(officeCard as { eyebrow?: string }).eyebrow || content.badge}
+                </span>
+                <h3 className="mt-3 text-[34px] font-bold leading-[1.12] tracking-[-0.02em] text-white sm:text-[40px]">
                   {officeCard.title}
                 </h3>
+                {(officeCard as { description?: string }).description && (
+                  <p className="mt-3 max-w-md text-sm leading-relaxed text-slate-200/85 sm:text-base">
+                    {(officeCard as { description?: string }).description}
+                  </p>
+                )}
               </div>
 
-              <div className="relative z-10 mt-12 divide-y divide-white/15 border-t border-white/15">
+              <div className="relative z-10 mt-8 flex flex-1 flex-col gap-4">
                 {officeCard.items.map((item, idx) => {
                   const Icon = iconMap[item.icon] ?? MapPin;
                   const inner = (
-                    <div className="group/item flex items-start gap-4 py-5 transition-transform duration-200 hover:translate-x-1">
-                      <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-white/15 bg-white/10 text-[#F26A1B] backdrop-blur-xs transition-all duration-300 group-hover/item:border-[#F26A1B] group-hover/item:bg-[#F26A1B] group-hover/item:text-white md:h-14 md:w-14">
-                        <Icon className="h-5 w-5 md:h-7 md:w-7" strokeWidth={2} />
+                    <div className="group/item flex items-start gap-4 rounded-2xl border border-white/10 bg-white/[0.05] p-4 transition-all duration-300 hover:-translate-y-1 hover:border-[#F26A1B]/60 hover:bg-white/[0.1] hover:shadow-[0_14px_30px_rgba(0,0,0,0.16)] sm:p-5">
+                      <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-[#F26A1B] text-white shadow-[0_10px_24px_rgba(242,106,27,0.35)] transition-all duration-300 group-hover/item:scale-110 group-hover/item:-rotate-6 group-hover/item:bg-white group-hover/item:text-[#F26A1B] md:h-14 md:w-14">
+                        <Icon className="h-6 w-6 md:h-7 md:w-7" strokeWidth={1.8} />
                       </div>
                       <div className="min-w-0 flex-1">
-                        <p className="text-sm font-bold text-white sm:text-lg">
+                        <p className="text-base font-bold text-white sm:text-lg">
                           {item.title}
                         </p>
-                        <p className="mt-0.5 text-sm text-slate-200/85 sm:text-base">
+                        <p className="mt-1 text-sm leading-relaxed text-slate-200/85 sm:text-[15px]">
                           {item.subtitle}
                         </p>
                       </div>
+                      <ArrowRight className="mt-1 h-5 w-5 shrink-0 text-white/35 transition-all duration-300 group-hover/item:translate-x-1 group-hover/item:text-[#F26A1B]" />
                     </div>
                   );
 
@@ -307,10 +313,7 @@ export default function Contact({
                       delay={Math.min(idx * 80, 320)}
                     >
                       {item.href ? (
-                        <a
-                          href={item.href}
-                          className="block focus:outline-none"
-                        >
+                        <a href={item.href} className="block focus:outline-none">
                           {inner}
                         </a>
                       ) : (

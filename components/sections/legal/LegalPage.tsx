@@ -34,7 +34,7 @@ export default function LegalPage({
               {data.badge}
             </span>
           )}
-          <h1 className="mt-1 text-3xl font-bold leading-[1.15] tracking-tight text-[#0B1F3D] sm:text-4xl lg:text-[42px]">
+          <h1 className="mt-1 text-[34px] font-bold leading-[1.12] tracking-[-0.02em] text-[#0B1F3D] sm:text-[40px]">
             {data.title}
           </h1>
           <p className="mt-4 inline-flex items-center rounded-full border border-slate-200 bg-[#F4F7FA] px-3.5 py-1 text-xs font-semibold text-slate-600 transition-colors duration-200 hover:border-[#F26A1B]/50 hover:text-[#0B1F3D]">

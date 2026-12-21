@@ -544,29 +544,7 @@
                 }
               ],
               "heroImage": "/img4.webp",
-              "heroImageAlt": "Happy applicants holding passports at an international airport",
-              "features": [
-                {
-                  "iconName": "globe",
-                  "title": "Global Visa",
-                  "subtitle": "Coverage"
-                },
-                {
-                  "iconName": "shield",
-                  "title": "Safe & Secure",
-                  "subtitle": "Processing"
-                },
-                {
-                  "iconName": "file-text",
-                  "title": "Personalized",
-                  "subtitle": "Legal Guidance"
-                },
-                {
-                  "iconName": "headphones",
-                  "title": "24/7",
-                  "subtitle": "Support"
-                }
-              ]
+              "heroImageAlt": "Happy applicants holding passports at an international airport"
             }
           ]
         }
@@ -1732,28 +1710,6 @@
             "titlePrefix": "Built on the details",
             "highlightedTitle": "embassies check first",
             "description": "Every file we send is reviewed against the consulate's own checklist, so fewer applications come back for corrections.",
-            "stats": [
-              {
-                "id": "stat-1",
-                "value": "15K+",
-                "label": "Families guided to approval"
-              },
-              {
-                "id": "stat-2",
-                "value": "100+",
-                "label": "Countries and consulates served"
-              },
-              {
-                "id": "stat-3",
-                "value": "99%",
-                "label": "Applications filed without rework"
-              },
-              {
-                "id": "stat-4",
-                "value": "12 yrs",
-                "label": "Of consular practice"
-              }
-            ],
             "features": [
               {
                 "id": "feature-1",
@@ -1792,7 +1748,33 @@
               "current": "Why Choose Us",
               "image": "/img5.webp",
               "imageAlt": "Why choose Nationsphere immigration advisors"
-            }
+            },
+            "highlights": [
+              {
+                "id": "hl-1",
+                "iconName": "user-check",
+                "title": "Personal case manager",
+                "desc": "One dedicated advisor owns your file from first call to final decision."
+              },
+              {
+                "id": "hl-2",
+                "iconName": "file-check",
+                "title": "Clear, honest guidance",
+                "desc": "You get a documented plan, realistic timelines, and no hidden steps."
+              },
+              {
+                "id": "hl-3",
+                "iconName": "globe",
+                "title": "Global reach, local care",
+                "desc": "We support applications across countries while staying close to your case."
+              },
+              {
+                "id": "hl-4",
+                "iconName": "shield-check",
+                "title": "Secure & confidential",
+                "desc": "Your documents and personal data are handled with strict privacy controls."
+              }
+            ]
           }
         }
       },
@@ -2806,7 +2788,7 @@
       "Contact": {
         "variants": {
           "NationsphereEmbassiesContact1": {
-            "badge": "Contact us",
+            "badge": "Get in touch",
             "title": "Talk to a consular advisor",
             "subtitle": "Share your destination and timeline. A licensed advisor will get back to you with a clear plan.",
             "form": {
@@ -2838,28 +2820,31 @@
               "agreeSuffix": "and consent to be contacted about this enquiry."
             },
             "officeCard": {
-              "title": "Offices across the United States",
+              "title": "Contact Information",
               "bgImage": "/img3.webp",
               "bgImageAlt": "Global immigration offices background",
               "items": [
                 {
                   "icon": "map-pin",
-                  "title": "New York ? Los Angeles ? Chicago ? Houston",
-                  "subtitle": "120 Madison Avenue, New York, NY 10016"
+                  "title": "Visit our office",
+                  "subtitle": "120 Madison Avenue, New York, NY 10016",
+                  "href": "https://maps.google.com/?q=120+Madison+Avenue+New+York+NY+10016"
                 },
                 {
                   "icon": "phone",
-                  "title": "+1 (000) 000-0000",
-                  "subtitle": "Mon to Fri, 9 am to 5 pm ET",
+                  "title": "Call us",
+                  "subtitle": "+1 (000) 000-0000 · Mon–Fri, 9 am–5 pm ET",
                   "href": "tel:+12125550148"
                 },
                 {
                   "icon": "mail",
-                  "title": "info@example.com",
-                  "subtitle": "We reply within one business day",
+                  "title": "Email us",
+                  "subtitle": "info@example.com · We reply within one business day",
                   "href": "mailto:info@example.com"
                 }
-              ]
+              ],
+              "eyebrow": "Contact details",
+              "description": "Reach out through any channel below and our team will guide you to the right next step."
             },
             "map": {
               "title": "United States Office & Service Coverage",
@@ -3233,7 +3218,9 @@
             },
             "navigation": {
               "backLabel": "Back",
-              "continueLabel": "Continue"
+              "continueLabel": "Continue",
+              "incompleteWarning": "Please complete the current step before moving on.",
+              "stepLockedWarning": "Complete the current step first to unlock this step."
             },
             "breadcrumb": {
               "title": "Visa Assessment",

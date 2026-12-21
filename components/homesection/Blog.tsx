@@ -75,7 +75,7 @@ export default function Blog({
               <span className="h-[2px] w-8 bg-[#F26A1B]" />
               {content.badge}
             </span>
-            <h2 className="mt-1 text-3xl font-bold leading-tight text-[#0F2747] sm:text-4xl lg:text-5xl">
+            <h2 className="mt-1 text-[34px] font-bold leading-[1.12] tracking-[-0.02em] text-[#0F2747] sm:text-[40px]">
               {content.titlePrefix}{" "}
               <span className="text-[#F26A1B]">{content.highlightedTitle}</span>
             </h2>
@@ -178,7 +178,7 @@ export default function Blog({
               <span className="h-[2px] w-8 bg-[#F26A1B]" />
               {content.badge}
             </span>
-            <h2 className="mt-1 text-3xl font-bold leading-tight text-[#0F2747] sm:text-4xl lg:text-5xl">
+            <h2 className="mt-1 text-[34px] font-bold leading-[1.12] tracking-[-0.02em] text-[#0F2747] sm:text-[40px]">
               {content.titlePrefix}{" "}
               <span className="text-[#F26A1B]">{content.highlightedTitle}</span>
             </h2>

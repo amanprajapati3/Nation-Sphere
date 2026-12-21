@@ -75,7 +75,7 @@ export default function BreadcrumbBanner({
               <div className="min-w-0">
                 <div className="mb-2 h-1 w-12 bg-[#ee6e05]" />
 
-                <h1 className="text-3xl font-bold leading-tight tracking-tight text-[#102B50] sm:text-4xl lg:text-5xl">
+                <h1 className="text-[34px] font-bold leading-[1.12] tracking-[-0.02em] text-[#102B50] sm:text-[40px]">
                   {title}
                 </h1>
               </div>

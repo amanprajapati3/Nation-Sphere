@@ -176,7 +176,7 @@ function TeamDetailContent({
             <span className="text-xs font-bold uppercase tracking-[0.18em] text-[#F26A1B]">
               {site.team.detailLabels?.eyebrow}
             </span>
-            <h2 className="mt-2 text-3xl font-bold tracking-tight text-[#0B1F3D] sm:text-4xl lg:text-5xl">
+            <h2 className="mt-2 text-[34px] font-bold leading-[1.12] tracking-[-0.02em] text-[#0B1F3D] sm:text-[40px]">
               {member.name}
             </h2>
             <p className="mt-2 text-base font-bold text-[#F26A1B] sm:text-lg">

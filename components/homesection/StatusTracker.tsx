@@ -40,7 +40,7 @@ export default function StatusTracker({
             </span>
           </div>
 
-          <h2 className="mt-3 text-3xl font-bold leading-[1.15] tracking-tight text-[#0F2747] sm:text-4xl lg:text-[42px]">
+          <h2 className="mt-3 text-[34px] font-bold leading-[1.12] tracking-[-0.02em] text-[#0F2747] sm:text-[40px]">
             {content.titlePrefix}{" "}
             <span className="text-[#F26A1B]">{content.highlightedTitle}</span>
           </h2>

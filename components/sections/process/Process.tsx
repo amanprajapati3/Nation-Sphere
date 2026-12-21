@@ -152,7 +152,7 @@ export default function Process({
             </span>
           )}
 
-          <h2 className="mt-1 text-3xl font-bold leading-[1.15] tracking-tight text-[#0B1F3D] sm:text-4xl lg:text-[44px]">
+          <h2 className="mt-1 text-[34px] font-bold leading-[1.12] tracking-[-0.02em] text-[#0B1F3D] sm:text-[40px]">
             {content.titlePrefix ? (
               <>
                 {content.titlePrefix}{" "}
