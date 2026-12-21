@@ -1,6 +1,7 @@
+
 import Image from "next/image";
 import Link from "next/link";
-import { ChevronRight } from "lucide-react";
+import { ChevronRight, Landmark } from "lucide-react";
 import ScrollReveal from "./ScrollReveal";
 
 export interface BreadcrumbBannerProps {
@@ -24,7 +25,8 @@ export default function BreadcrumbBanner({
   homeHref = "/",
   className = "",
 }: BreadcrumbBannerProps) {
-  const bannerImage = "/img5.webp";
+  const bannerImage = image || "/img5.webp";
+
   const trail = details
     ? [
         { label: homeLabel, href: homeHref },
@@ -41,31 +43,49 @@ export default function BreadcrumbBanner({
 
   return (
     <section
-      className={`relative isolate overflow-hidden bg-[#061830] ${className}`}
+      className={`relative isolate overflow-hidden bg-[#F4F7FC] ${className}`}
     >
-      {/* Mobile background image - below 640px only */}
-      <div className="absolute inset-0 sm:hidden">
+      {/* Background Image */}
+      <div className="absolute inset-0 sm:left-[38%]">
         <Image
           src={bannerImage}
           alt={imageAlt ?? title}
           fill
           priority
-          sizes="100vw"
+          sizes="(min-width: 640px) 62vw, 100vw"
           className="object-cover object-center"
         />
-        <div className="absolute inset-0 bg-gradient-to-r from-[#061830]/80 via-[#061830]/55 to-[#061830]/30" />
+
+        <div className="absolute inset-0 bg-gradient-to-r from-[#F4F7FC] via-[#F4F7FC]/80 to-transparent sm:from-[#F4F7FC] sm:via-[#F4F7FC]/30 sm:to-transparent" />
       </div>
 
-      <div className="relative grid min-h-[240px] sm:min-h-[320px] sm:grid-cols-[50%_50%]">
-        {/* Left: Breadcrumb trail + Title */}
+      {/* Soft Background Decoration */}
+      <div className="pointer-events-none absolute -left-28 -top-40 h-[400px] w-[400px] rounded-full bg-[#DCE8F8]/60 blur-3xl" />
+
+      <div className="relative grid min-h-[240px] sm:min-h-[320px] sm:grid-cols-[55%_45%] lg:min-h-[350px]">
+        {/* Left Content */}
         <ScrollReveal
           direction="left"
-          className="relative z-10 flex items-center px-4 py-12 sm:px-6 lg:py-16 lg:pl-12 lg:pr-8"
+          className="relative z-20 flex items-center px-5 py-12 sm:px-7 lg:px-12 lg:py-16"
         >
-          <div className="mx-auto w-full max-w-3xl lg:mx-0">
+          <div className="w-full max-w-3xl">
+            <div className="flex items-center gap-4">
+              <div className="hidden h-16 w-16 shrink-0 items-center justify-center rounded-xl border border-[#D5DFEC] bg-white/70 text-[#163B70] shadow-sm sm:flex">
+                <Landmark className="h-8 w-8" strokeWidth={1.4} />
+              </div>
+
+              <div className="min-w-0">
+                <div className="mb-2 h-1 w-12 bg-[#ee6e05]" />
+
+                <h1 className="text-3xl font-bold leading-tight tracking-tight text-[#102B50] sm:text-4xl lg:text-5xl">
+                  {title}
+                </h1>
+              </div>
+            </div>
+
             <nav
               aria-label="Breadcrumb"
-              className="flex flex-wrap items-center gap-1.5 text-xs font-medium text-slate-300 sm:text-sm"
+              className="mt-5 flex flex-wrap items-center gap-2 text-base font-medium text-[#526781] sm:text-lg"
             >
               {trail.map((item, index) => {
                 const isLast = index === trail.length - 1;
@@ -73,12 +93,12 @@ export default function BreadcrumbBanner({
                 return (
                   <span
                     key={`${item.label}-${index}`}
-                    className="inline-flex items-center gap-1.5"
+                    className="inline-flex items-center gap-2"
                   >
                     {item.href && !isLast ? (
                       <Link
                         href={item.href}
-                        className="transition-colors duration-200 hover:text-white"
+                        className="transition-colors duration-200 hover:text-[#ee6e05]"
                       >
                         {item.label}
                       </Link>
@@ -87,8 +107,8 @@ export default function BreadcrumbBanner({
                         aria-current={isLast ? "page" : undefined}
                         className={
                           isLast
-                            ? "font-semibold text-[#F26A1B]"
-                            : "text-slate-300"
+                            ? "font-semibold text-[#da6506]"
+                            : "text-[#526781]"
                         }
                       >
                         {item.label}
@@ -98,37 +118,29 @@ export default function BreadcrumbBanner({
                     {!isLast && (
                       <ChevronRight
                         aria-hidden="true"
-                        className="h-3.5 w-3.5 text-slate-400"
+                        className="h-3.5 w-3.5 text-[#8293A8]"
                       />
                     )}
                   </span>
                 );
               })}
             </nav>
-
-            <h1 className="mt-3 text-3xl font-bold leading-tight tracking-tight text-white sm:text-4xl lg:text-5xl">
-              {title}
-            </h1>
           </div>
         </ScrollReveal>
 
-        {/* Right: Original split image - sm and above */}
+        {/* Right Image Decorations */}
         <ScrollReveal
           direction="right"
           delay={100}
-          className="relative hidden min-h-[260px] overflow-hidden sm:block lg:min-h-[320px]"
+          className="pointer-events-none absolute inset-y-0 right-0 hidden w-[46%] overflow-hidden sm:block"
         >
-          <div className="absolute inset-0 overflow-hidden sm:[clip-path:polygon(18%_0,100%_0,100%_100%,0_100%)]">
-            <Image
-              src={bannerImage}
-              alt={imageAlt ?? title}
-              fill
-              priority
-              sizes="(min-width:1024px) 50vw, 50vw"
-              className="object-cover object-center"
-            />
-          </div>
+          <div className="absolute right-[-95px] top-[-100px] h-[560px] w-[100px] rotate-[35deg] bg-[#ee6e05]/90" />
+
+          <div className="absolute right-[-145px] top-[-100px] h-[560px] w-[100px] rotate-[35deg] bg-[#174A86]/90" />
+
+          <div className="absolute bottom-[-170px] right-[-70px] h-[300px] w-[300px] rounded-full border-[25px] border-white/30" />
         </ScrollReveal>
+
       </div>
     </section>
   );
